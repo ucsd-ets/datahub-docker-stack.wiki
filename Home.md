@@ -2,3 +2,4 @@ Welcome to the datahub-docker-stack wiki!
 
 | Commit | Image | Manifest |
 |--------|-------|----------|
+|[`ec12f6b`](https://github.com/ucsd-ets/datahub-docker-stack/commit/ec12f6b)|`ucsdets/datahub-base-notebook:2021.3-ec12f6b`<br>`ucsdets/datahub-base-notebook:2021.2-ec12f6b`<br>`ucsdets/scipy-ml-notebook:2021.2-ec12f6b`<br>`ucsdets/datascience-notebook:2021.3-ec12f6b`<br>`ucsdets/datascience-notebook:2021.2-ec12f6b`|[Link](https://github.com/ucsd-ets/datahub-docker-stack/wiki/ucsdets-datahub-base-notebook-2021.2-ec12f6b)<br>[Link](https://github.com/ucsd-ets/datahub-docker-stack/wiki/ucsdets-datascience-notebook-2021.3-ec12f6b)<br>[Link](https://github.com/ucsd-ets/datahub-docker-stack/wiki/ucsdets-scipy-ml-notebook-2021.2-ec12f6b)<br>[Link](https://github.com/ucsd-ets/datahub-docker-stack/wiki/ucsdets-datascience-notebook-2021.2-ec12f6b)<br>[Link](https://github.com/ucsd-ets/datahub-docker-stack/wiki/ucsdets-datahub-base-notebook-2021.3-ec12f6b)|
