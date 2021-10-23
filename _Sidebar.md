@@ -2,4 +2,4 @@
 <br/>
 [Image Dependency](Image-Dependency)
 <br/>
-[Stable Tag](Stable_tag)
+[Stable Tag](Stable-Tag)
