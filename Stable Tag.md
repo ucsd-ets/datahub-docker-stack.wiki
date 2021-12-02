@@ -1,3 +1,3 @@
 | Image | Manifest |
 | :- | :- |
-|`ucsdets/datahub-base-notebook:2021.2-stable`<br>`ucsdets/scipy-ml-notebook:2021.2-stable`<br>`ucsdets/datascience-notebook:2021.2-stable`|[Link](https://github.com/ucsd-ets/datahub-docker-stack/wiki/ucsdets-datascience-notebook-2021.2-stable)<br>[Link](https://github.com/ucsd-ets/datahub-docker-stack/wiki/ucsdets-datahub-base-notebook-2021.2-stable)<br>[Link](https://github.com/ucsd-ets/datahub-docker-stack/wiki/ucsdets-scipy-ml-notebook-2021.2-stable)|
+|`ucsdets/datahub-base-notebook:2022.1-stable`<br>`ucsdets/scipy-ml-notebook:2022.1-stable`<br>`ucsdets/datascience-notebook:2022.1-stable`|[Link](https://github.com/ucsd-ets/datahub-docker-stack/wiki/ucsdets-datahub-base-notebook-2022.1-stable)<br>[Link](https://github.com/ucsd-ets/datahub-docker-stack/wiki/ucsdets-scipy-ml-notebook-2022.1-stable)<br>[Link](https://github.com/ucsd-ets/datahub-docker-stack/wiki/ucsdets-datascience-notebook-2022.1-stable)|
