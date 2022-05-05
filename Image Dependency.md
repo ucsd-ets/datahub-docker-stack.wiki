@@ -1,6 +1,9 @@
 # Image Dependency
 ```csv
 image,dep
+ucsdets/scipy-ml-notebook:2022.1-dc4dc66,ucsdets/datahub-base-notebook:2022.1-dc4dc66
+ucsdets/datascience-notebook:2022.1-dc4dc66,ucsdets/datahub-base-notebook:2022.1-dc4dc66
+ucsdets/rstudio-notebook:2022.1-dc4dc66,ucsdets/datahub-base-notebook:2022.1-dc4dc66
 ucsdets/scipy-ml-notebook:2022.1-102ed38,ucsdets/datahub-base-notebook:2022.1-102ed38
 ucsdets/datascience-notebook:2022.1-102ed38,ucsdets/datahub-base-notebook:2022.1-102ed38
 ucsdets/scipy-ml-notebook:2022.1-fb78be0,ucsdets/datahub-base-notebook:2022.1-fb78be0
