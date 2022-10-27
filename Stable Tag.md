@@ -1,0 +1,3 @@
+| Image | Manifest |
+| :- | :- |
+|`ucsdets/datahub-base-notebook:2023.1.X`<br>`ucsdets/rstudio-notebook:2023.1.X`<br>`ucsdets/datascience-notebook:2023.1.X`<br>`ucsdets/scipy-ml-notebook:2023.1.X`|[Link](https://github.com/ucsd-ets/datahub-docker-stack/wiki/ucsdets-datahub-base-notebook-2023.1.X)<br>[Link](https://github.com/ucsd-ets/datahub-docker-stack/wiki/ucsdets-rstudio-notebook-2023.1.X)<br>[Link](https://github.com/ucsd-ets/datahub-docker-stack/wiki/ucsdets-datascience-notebook-2023.1.X)<br>[Link](https://github.com/ucsd-ets/datahub-docker-stack/wiki/ucsdets-scipy-ml-notebook-2023.1.X)|
