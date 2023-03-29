@@ -1,7 +1,7 @@
 |    | createdAt           | CMD                    | hSize   | hcumSize   | elapsed   | Tags                                             |
 |---:|:--------------------|:-----------------------|:--------|:-----------|:----------|:-------------------------------------------------|
-|  0 | 2023-03-29 05:38:08 | `WORKDIR /home/jovyan` | 0 B     | 5.0 GB     |           | ['ucsdets/datahub-base-notebook:2023.2-c13432d'] |
-| 16 | 2023-03-29 06:16:36 | `conda init bash`      | 4.3 kB  | 6.1 GB     | 9s        | ['ucsdets/rstudio-notebook:2023.2-c13432d']      |
+|  0 | 2023-03-29 20:16:55 | `WORKDIR /home/jovyan` | 0 B     | 5.0 GB     |           | ['ucsdets/datahub-base-notebook:2023.2-d8de4e9'] |
+| 16 | 2023-03-29 21:01:08 | `conda init bash`      | 4.3 kB  | 6.1 GB     | 10s       | ['ucsdets/rstudio-notebook:2023.2-d8de4e9']      |
 
 ## Python Version
 

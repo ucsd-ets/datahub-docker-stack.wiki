@@ -1,7 +1,7 @@
 |    | createdAt           | CMD                    | hSize   | hcumSize   | elapsed   | Tags                                             |
 |---:|:--------------------|:-----------------------|:--------|:-----------|:----------|:-------------------------------------------------|
 |  0 | 2021-07-25 17:05:15 | `WORKDIR /home/jovyan` | 0 B     | 4.0 GB     |           | ['jupyter/datascience-notebook:python-3.9.5']    |
-| 18 | 2023-03-29 05:38:08 | `WORKDIR /home/jovyan` | 0 B     | 5.0 GB     | 8s        | ['ucsdets/datahub-base-notebook:2023.2-c13432d'] |
+| 18 | 2023-03-29 20:16:55 | `WORKDIR /home/jovyan` | 0 B     | 5.0 GB     | 10s       | ['ucsdets/datahub-base-notebook:2023.2-d8de4e9'] |
 
 ## Python Version
 

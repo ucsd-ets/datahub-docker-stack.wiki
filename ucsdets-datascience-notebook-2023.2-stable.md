@@ -1,7 +1,7 @@
 |    | createdAt           | CMD                    | hSize   | hcumSize   | elapsed   | Tags                                             |
 |---:|:--------------------|:-----------------------|:--------|:-----------|:----------|:-------------------------------------------------|
-|  0 | 2023-03-29 05:38:08 | `WORKDIR /home/jovyan` | 0 B     | 5.0 GB     |           | ['ucsdets/datahub-base-notebook:2023.2-c13432d'] |
-|  4 | 2023-03-29 05:44:37 | `ENV SHELL=/bin/bash`  | 0 B     | 5.2 GB     | 9s        | ['ucsdets/datascience-notebook:2023.2-c13432d']  |
+|  0 | 2023-03-29 20:16:55 | `WORKDIR /home/jovyan` | 0 B     | 5.0 GB     |           | ['ucsdets/datahub-base-notebook:2023.2-d8de4e9'] |
+|  4 | 2023-03-29 20:24:22 | `ENV SHELL=/bin/bash`  | 0 B     | 5.2 GB     | 11s       | ['ucsdets/datascience-notebook:2023.2-d8de4e9']  |
 
 ## Python Version
 
@@ -148,7 +148,7 @@ pickleshare                   0.7.5
 Pillow                        8.3.1
 pip                           21.1.3
 platformdirs                  3.2.0
-plotly                        5.13.1
+plotly                        5.14.0
 pluggy                        1.0.0
 pooch                         1.4.0
 prometheus-client             0.11.0
@@ -507,7 +507,7 @@ pillow                    8.3.1            py39ha612740_0    conda-forge
 pip                       21.1.3             pyhd8ed1ab_0    conda-forge
 pixman                    0.40.0               h36c2ea0_0    conda-forge
 platformdirs              3.2.0                    pypi_0    pypi
-plotly                    5.13.1                   pypi_0    pypi
+plotly                    5.14.0                   pypi_0    pypi
 pluggy                    1.0.0                    pypi_0    pypi
 pooch                     1.4.0              pyhd8ed1ab_0    conda-forge
 prometheus_client         0.11.0             pyhd8ed1ab_0    conda-forge
