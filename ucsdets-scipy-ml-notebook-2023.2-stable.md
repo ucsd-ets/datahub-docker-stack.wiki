@@ -1,7 +1,7 @@
 |    | createdAt           | CMD                                                                                                                                                        | hSize   | hcumSize   | elapsed   | Tags                                             |
 |---:|:--------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------|:--------|:-----------|:----------|:-------------------------------------------------|
-|  0 | 2023-04-03 23:28:09 | `WORKDIR /home/jovyan`                                                                                                                                     | 0 B     | 5.0 GB     |           | ['ucsdets/datahub-base-notebook:2023.2-cb5c13f'] |
-| 23 | 2023-04-03 23:53:46 | `6 CUDA_VERSION=11.8 LIBNVINFER=7.2.2 LIBNVINFER_MAJOR_VERSION=7 TORCH_AUD_VER=0.9.0 TORCH_VER=1.9.0+cu111 TORCH_VIS_VER=0.10.0+cu111  . /tmp/activate.sh` | 0 B     | 21.5 GB    | 0s        | ['ucsdets/scipy-ml-notebook:2023.2-cb5c13f']     |
+|  0 | 2023-03-29 20:16:55 | `WORKDIR /home/jovyan`                                                                                                                                     | 0 B     | 5.0 GB     |           | ['ucsdets/datahub-base-notebook:2023.2-d8de4e9'] |
+| 21 | 2023-03-29 20:43:50 | `6 CUDA_VERSION=11.8 LIBNVINFER=7.2.2 LIBNVINFER_MAJOR_VERSION=7 TORCH_AUD_VER=0.9.0 TORCH_VER=1.9.0+cu111 TORCH_VIS_VER=0.10.0+cu111  . /tmp/activate.sh` | 0 B     | 21.5 GB    | 37s       | ['ucsdets/scipy-ml-notebook:2023.2-d8de4e9']     |
 
 ## Python Version
 
@@ -73,8 +73,8 @@ gast                           0.4.0
 gitdb                          4.0.10
 GitPython                      3.1.31
 gmpy2                          2.1.0b5
-google-auth                    2.17.1
-google-auth-oauthlib           1.0.0
+google-auth                    2.17.0
+google-auth-oauthlib           0.4.6
 google-pasta                   0.2.0
 GPUtil                         1.4.0
 greenlet                       1.1.0
@@ -91,7 +91,7 @@ ipympl                         0.7.0
 ipython                        7.25.0
 ipython-genutils               0.2.0
 ipywidgets                     7.6.3
-jax                            0.4.8
+jax                            0.4.7
 jedi                           0.18.0
 Jinja2                         3.0.1
 joblib                         1.0.1
@@ -199,7 +199,7 @@ pytz                           2021.1
 PyWavelets                     1.1.1
 PyYAML                         5.4.1
 pyzmq                          25.0.2
-rapidfuzz                      2.15.0
+rapidfuzz                      2.13.7
 regex                          2023.3.23
 requests                       2.26.0
 requests-oauthlib              1.3.1
@@ -231,7 +231,7 @@ sympy                          1.8
 tables                         3.6.1
 tblib                          1.7.0
 tenacity                       8.2.2
-tensorboard                    2.12.1
+tensorboard                    2.12.0
 tensorboard-data-server        0.7.0
 tensorboard-plugin-wit         1.8.1
 tensorflow                     2.12.0
@@ -418,8 +418,8 @@ gitdb                     4.0.10                   pypi_0    pypi
 gitpython                 3.1.31                   pypi_0    pypi
 gmp                       6.2.1                h58526e2_0    conda-forge
 gmpy2                     2.1.0b5          py39h78fa15d_0    conda-forge
-google-auth               2.17.1                   pypi_0    pypi
-google-auth-oauthlib      1.0.0                    pypi_0    pypi
+google-auth               2.17.0                   pypi_0    pypi
+google-auth-oauthlib      0.4.6                    pypi_0    pypi
 google-pasta              0.2.0                    pypi_0    pypi
 gputil                    1.4.0                    pypi_0    pypi
 graphite2                 1.3.13            h58526e2_1001    conda-forge
@@ -443,7 +443,7 @@ ipympl                    0.7.0              pyhd8ed1ab_0    conda-forge
 ipython                   7.25.0           py39hef51801_1    conda-forge
 ipython_genutils          0.2.0                      py_1    conda-forge
 ipywidgets                7.6.3              pyhd3deb0d_0    conda-forge
-jax                       0.4.8                    pypi_0    pypi
+jax                       0.4.7                    pypi_0    pypi
 jbig                      2.1               h7f98852_2003    conda-forge
 jedi                      0.18.0           py39hf3d152e_2    conda-forge
 jinja2                    3.0.1              pyhd8ed1ab_0    conda-forge
@@ -826,7 +826,7 @@ r-yaml                    2.2.1             r41hcfec24a_1    conda-forge
 r-yardstick               0.0.8             r41h03ef668_0    conda-forge
 r-zip                     2.2.0             r41hcfec24a_0    conda-forge
 r-zoo                     1.8_9             r41hcfec24a_1    conda-forge
-rapidfuzz                 2.15.0                   pypi_0    pypi
+rapidfuzz                 2.13.7                   pypi_0    pypi
 readline                  8.1                  h46c0cb4_0    conda-forge
 regex                     2023.3.23                pypi_0    pypi
 reproc                    14.2.1               h36c2ea0_0    conda-forge
@@ -865,7 +865,7 @@ sympy                     1.8              py39hf3d152e_0    conda-forge
 sysroot_linux-64          2.12                he073ed8_14    conda-forge
 tblib                     1.7.0              pyhd8ed1ab_0    conda-forge
 tenacity                  8.2.2                    pypi_0    pypi
-tensorboard               2.12.1                   pypi_0    pypi
+tensorboard               2.12.0                   pypi_0    pypi
 tensorboard-data-server   0.7.0                    pypi_0    pypi
 tensorboard-plugin-wit    1.8.1                    pypi_0    pypi
 tensorflow                2.12.0                   pypi_0    pypi

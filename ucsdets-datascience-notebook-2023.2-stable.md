@@ -1,7 +1,7 @@
 |    | createdAt           | CMD                    | hSize   | hcumSize   | elapsed   | Tags                                             |
 |---:|:--------------------|:-----------------------|:--------|:-----------|:----------|:-------------------------------------------------|
-|  0 | 2023-04-03 23:28:09 | `WORKDIR /home/jovyan` | 0 B     | 5.0 GB     |           | ['ucsdets/datahub-base-notebook:2023.2-cb5c13f'] |
-|  4 | 2023-04-03 23:35:02 | `ENV SHELL=/bin/bash`  | 0 B     | 5.2 GB     | 0s        | ['ucsdets/datascience-notebook:2023.2-cb5c13f']  |
+|  0 | 2023-03-29 20:16:55 | `WORKDIR /home/jovyan` | 0 B     | 5.0 GB     |           | ['ucsdets/datahub-base-notebook:2023.2-d8de4e9'] |
+|  4 | 2023-03-29 20:24:22 | `ENV SHELL=/bin/bash`  | 0 B     | 5.2 GB     | 11s       | ['ucsdets/datascience-notebook:2023.2-d8de4e9']  |
 
 ## Python Version
 
@@ -173,7 +173,7 @@ pytz                          2021.1
 PyWavelets                    1.1.1
 PyYAML                        5.4.1
 pyzmq                         25.0.2
-rapidfuzz                     2.15.0
+rapidfuzz                     2.13.7
 regex                         2023.3.23
 requests                      2.26.0
 requests-unixsocket           0.2.0
@@ -744,7 +744,7 @@ r-yaml                    2.2.1             r41hcfec24a_1    conda-forge
 r-yardstick               0.0.8             r41h03ef668_0    conda-forge
 r-zip                     2.2.0             r41hcfec24a_0    conda-forge
 r-zoo                     1.8_9             r41hcfec24a_1    conda-forge
-rapidfuzz                 2.15.0                   pypi_0    pypi
+rapidfuzz                 2.13.7                   pypi_0    pypi
 readline                  8.1                  h46c0cb4_0    conda-forge
 regex                     2023.3.23                pypi_0    pypi
 reproc                    14.2.1               h36c2ea0_0    conda-forge
