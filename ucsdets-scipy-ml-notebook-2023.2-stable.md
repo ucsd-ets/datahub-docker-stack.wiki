@@ -1,7 +1,7 @@
 |    | createdAt           | CMD                                                                                                                                                        | hSize   | hcumSize   | elapsed   | Tags                                             |
 |---:|:--------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------|:--------|:-----------|:----------|:-------------------------------------------------|
-|  0 | 2023-03-29 20:16:55 | `WORKDIR /home/jovyan`                                                                                                                                     | 0 B     | 5.0 GB     |           | ['ucsdets/datahub-base-notebook:2023.2-d8de4e9'] |
-| 21 | 2023-03-29 20:43:50 | `6 CUDA_VERSION=11.8 LIBNVINFER=7.2.2 LIBNVINFER_MAJOR_VERSION=7 TORCH_AUD_VER=0.9.0 TORCH_VER=1.9.0+cu111 TORCH_VIS_VER=0.10.0+cu111  . /tmp/activate.sh` | 0 B     | 21.5 GB    | 37s       | ['ucsdets/scipy-ml-notebook:2023.2-d8de4e9']     |
+|  0 | 2023-04-04 16:30:12 | `WORKDIR /home/jovyan`                                                                                                                                     | 0 B     | 5.0 GB     |           | ['ucsdets/datahub-base-notebook:2023.2-a1a5530'] |
+| 21 | 2023-04-04 16:50:17 | `6 CUDA_VERSION=11.8 LIBNVINFER=7.2.2 LIBNVINFER_MAJOR_VERSION=7 TORCH_AUD_VER=0.9.0 TORCH_VER=1.9.0+cu111 TORCH_VIS_VER=0.10.0+cu111  . /tmp/activate.sh` | 0 B     | 19.6 GB    | 0s        | ['ucsdets/scipy-ml-notebook:2023.2-a1a5530']     |
 
 ## Python Version
 
@@ -73,8 +73,8 @@ gast                           0.4.0
 gitdb                          4.0.10
 GitPython                      3.1.31
 gmpy2                          2.1.0b5
-google-auth                    2.17.0
-google-auth-oauthlib           0.4.6
+google-auth                    2.17.1
+google-auth-oauthlib           1.0.0
 google-pasta                   0.2.0
 GPUtil                         1.4.0
 greenlet                       1.1.0
@@ -91,7 +91,7 @@ ipympl                         0.7.0
 ipython                        7.25.0
 ipython-genutils               0.2.0
 ipywidgets                     7.6.3
-jax                            0.4.7
+jax                            0.4.8
 jedi                           0.18.0
 Jinja2                         3.0.1
 joblib                         1.0.1
@@ -147,10 +147,7 @@ numba                          0.53.1
 numexpr                        2.7.3
 numpy                          1.22.4
 nvidia-cublas-cu11             11.11.3.6
-nvidia-cublas-cu12             12.1.0.26
-nvidia-cuda-runtime-cu12       12.1.55
 nvidia-cudnn-cu11              8.6.0.163
-nvidia-cudnn-cu12              8.8.1.3
 oauthlib                       3.1.1
 olefile                        0.46
 opencv-contrib-python-headless 4.7.0.72
@@ -199,7 +196,7 @@ pytz                           2021.1
 PyWavelets                     1.1.1
 PyYAML                         5.4.1
 pyzmq                          25.0.2
-rapidfuzz                      2.13.7
+rapidfuzz                      2.15.0
 regex                          2023.3.23
 requests                       2.26.0
 requests-oauthlib              1.3.1
@@ -231,13 +228,12 @@ sympy                          1.8
 tables                         3.6.1
 tblib                          1.7.0
 tenacity                       8.2.2
-tensorboard                    2.12.0
+tensorboard                    2.12.1
 tensorboard-data-server        0.7.0
 tensorboard-plugin-wit         1.8.1
 tensorflow                     2.12.0
 tensorflow-estimator           2.12.0
 tensorflow-io-gcs-filesystem   0.32.0
-tensorrt                       8.6.0
 termcolor                      2.2.0
 terminado                      0.10.1
 testpath                       0.5.0
@@ -277,9 +273,7 @@ zipp                           3.5.0
 ```
 cudatoolkit               11.8.0              h37601d7_11    conda-forge
 nccl                      2.14.3.1             h0800d71_0    conda-forge
-nvidia-cuda-runtime-cu12  12.1.55                  pypi_0    pypi
 nvidia-cudnn-cu11         8.6.0.163                pypi_0    pypi
-nvidia-cudnn-cu12         8.8.1.3                  pypi_0    pypi
 ```
 
 
@@ -418,8 +412,8 @@ gitdb                     4.0.10                   pypi_0    pypi
 gitpython                 3.1.31                   pypi_0    pypi
 gmp                       6.2.1                h58526e2_0    conda-forge
 gmpy2                     2.1.0b5          py39h78fa15d_0    conda-forge
-google-auth               2.17.0                   pypi_0    pypi
-google-auth-oauthlib      0.4.6                    pypi_0    pypi
+google-auth               2.17.1                   pypi_0    pypi
+google-auth-oauthlib      1.0.0                    pypi_0    pypi
 google-pasta              0.2.0                    pypi_0    pypi
 gputil                    1.4.0                    pypi_0    pypi
 graphite2                 1.3.13            h58526e2_1001    conda-forge
@@ -443,7 +437,7 @@ ipympl                    0.7.0              pyhd8ed1ab_0    conda-forge
 ipython                   7.25.0           py39hef51801_1    conda-forge
 ipython_genutils          0.2.0                      py_1    conda-forge
 ipywidgets                7.6.3              pyhd3deb0d_0    conda-forge
-jax                       0.4.7                    pypi_0    pypi
+jax                       0.4.8                    pypi_0    pypi
 jbig                      2.1               h7f98852_2003    conda-forge
 jedi                      0.18.0           py39hf3d152e_2    conda-forge
 jinja2                    3.0.1              pyhd8ed1ab_0    conda-forge
@@ -554,10 +548,7 @@ numba                     0.53.1           py39h56b8d98_1    conda-forge
 numexpr                   2.7.3            py39hde0f152_0    conda-forge
 numpy                     1.22.4                   pypi_0    pypi
 nvidia-cublas-cu11        11.11.3.6                pypi_0    pypi
-nvidia-cublas-cu12        12.1.0.26                pypi_0    pypi
-nvidia-cuda-runtime-cu12  12.1.55                  pypi_0    pypi
 nvidia-cudnn-cu11         8.6.0.163                pypi_0    pypi
-nvidia-cudnn-cu12         8.8.1.3                  pypi_0    pypi
 oauthlib                  3.1.1              pyhd8ed1ab_0    conda-forge
 olefile                   0.46               pyh9f0ad1d_1    conda-forge
 openblas                  0.3.15          pthreads_h4748800_1    conda-forge
@@ -826,7 +817,7 @@ r-yaml                    2.2.1             r41hcfec24a_1    conda-forge
 r-yardstick               0.0.8             r41h03ef668_0    conda-forge
 r-zip                     2.2.0             r41hcfec24a_0    conda-forge
 r-zoo                     1.8_9             r41hcfec24a_1    conda-forge
-rapidfuzz                 2.13.7                   pypi_0    pypi
+rapidfuzz                 2.15.0                   pypi_0    pypi
 readline                  8.1                  h46c0cb4_0    conda-forge
 regex                     2023.3.23                pypi_0    pypi
 reproc                    14.2.1               h36c2ea0_0    conda-forge
@@ -865,13 +856,12 @@ sympy                     1.8              py39hf3d152e_0    conda-forge
 sysroot_linux-64          2.12                he073ed8_14    conda-forge
 tblib                     1.7.0              pyhd8ed1ab_0    conda-forge
 tenacity                  8.2.2                    pypi_0    pypi
-tensorboard               2.12.0                   pypi_0    pypi
+tensorboard               2.12.1                   pypi_0    pypi
 tensorboard-data-server   0.7.0                    pypi_0    pypi
 tensorboard-plugin-wit    1.8.1                    pypi_0    pypi
 tensorflow                2.12.0                   pypi_0    pypi
 tensorflow-estimator      2.12.0                   pypi_0    pypi
 tensorflow-io-gcs-filesystem 0.32.0                   pypi_0    pypi
-tensorrt                  8.6.0                    pypi_0    pypi
 termcolor                 2.2.0                    pypi_0    pypi
 terminado                 0.10.1           py39hf3d152e_0    conda-forge
 testpath                  0.5.0              pyhd8ed1ab_0    conda-forge
@@ -1469,10 +1459,10 @@ ubuntu-mono/now 19.04-0ubuntu3 all [installed,local]
 ucf/now 3.0038+nmu1 all [installed,local]
 unzip/now 6.0-25ubuntu1.1 amd64 [installed,local]
 util-linux/now 2.34-0.1ubuntu9.1 amd64 [installed,local]
-vim-common/now 2:8.1.2269-1ubuntu5.12 all [installed,local]
-vim-runtime/now 2:8.1.2269-1ubuntu5.12 all [installed,local]
-vim-tiny/now 2:8.1.2269-1ubuntu5.12 amd64 [installed,local]
-vim/now 2:8.1.2269-1ubuntu5.12 amd64 [installed,local]
+vim-common/now 2:8.1.2269-1ubuntu5.13 all [installed,local]
+vim-runtime/now 2:8.1.2269-1ubuntu5.13 all [installed,local]
+vim-tiny/now 2:8.1.2269-1ubuntu5.13 amd64 [installed,local]
+vim/now 2:8.1.2269-1ubuntu5.13 amd64 [installed,local]
 wget/now 1.20.3-1ubuntu2 amd64 [installed,local]
 x11-common/now 1:7.7+19ubuntu14 all [installed,local]
 x11proto-core-dev/now 2019.2-1ubuntu1 all [installed,local]

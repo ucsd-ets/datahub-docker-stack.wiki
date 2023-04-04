@@ -1,7 +1,7 @@
 |    | createdAt           | CMD                    | hSize   | hcumSize   | elapsed   | Tags                                             |
 |---:|:--------------------|:-----------------------|:--------|:-----------|:----------|:-------------------------------------------------|
 |  0 | 2021-07-25 17:05:15 | `WORKDIR /home/jovyan` | 0 B     | 4.0 GB     |           | ['jupyter/datascience-notebook:python-3.9.5']    |
-| 18 | 2023-03-29 20:16:55 | `WORKDIR /home/jovyan` | 0 B     | 5.0 GB     | 10s       | ['ucsdets/datahub-base-notebook:2023.2-d8de4e9'] |
+| 18 | 2023-04-04 16:30:12 | `WORKDIR /home/jovyan` | 0 B     | 5.0 GB     | 0s        | ['ucsdets/datahub-base-notebook:2023.2-a1a5530'] |
 
 ## Python Version
 
@@ -167,7 +167,7 @@ pytz                          2021.1
 PyWavelets                    1.1.1
 PyYAML                        5.4.1
 pyzmq                         25.0.2
-rapidfuzz                     2.13.7
+rapidfuzz                     2.15.0
 regex                         2023.3.23
 requests                      2.26.0
 requests-unixsocket           0.2.0
@@ -731,7 +731,7 @@ r-yaml                    2.2.1             r41hcfec24a_1    conda-forge
 r-yardstick               0.0.8             r41h03ef668_0    conda-forge
 r-zip                     2.2.0             r41hcfec24a_0    conda-forge
 r-zoo                     1.8_9             r41hcfec24a_1    conda-forge
-rapidfuzz                 2.13.7                   pypi_0    pypi
+rapidfuzz                 2.15.0                   pypi_0    pypi
 readline                  8.1                  h46c0cb4_0    conda-forge
 regex                     2023.3.23                pypi_0    pypi
 reproc                    14.2.1               h36c2ea0_0    conda-forge
@@ -1341,10 +1341,10 @@ ubuntu-mono/now 19.04-0ubuntu3 all [installed,local]
 ucf/now 3.0038+nmu1 all [installed,local]
 unzip/now 6.0-25ubuntu1.1 amd64 [installed,local]
 util-linux/now 2.34-0.1ubuntu9.1 amd64 [installed,local]
-vim-common/now 2:8.1.2269-1ubuntu5.12 all [installed,local]
-vim-runtime/now 2:8.1.2269-1ubuntu5.12 all [installed,local]
-vim-tiny/now 2:8.1.2269-1ubuntu5.12 amd64 [installed,local]
-vim/now 2:8.1.2269-1ubuntu5.12 amd64 [installed,local]
+vim-common/now 2:8.1.2269-1ubuntu5.13 all [installed,local]
+vim-runtime/now 2:8.1.2269-1ubuntu5.13 all [installed,local]
+vim-tiny/now 2:8.1.2269-1ubuntu5.13 amd64 [installed,local]
+vim/now 2:8.1.2269-1ubuntu5.13 amd64 [installed,local]
 wget/now 1.20.3-1ubuntu2 amd64 [installed,local]
 x11-common/now 1:7.7+19ubuntu14 all [installed,local]
 x11proto-core-dev/now 2019.2-1ubuntu1 all [installed,local]
