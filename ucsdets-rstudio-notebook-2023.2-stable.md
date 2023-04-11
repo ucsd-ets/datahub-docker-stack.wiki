@@ -1,7 +1,7 @@
 |    | createdAt           | CMD                    | hSize   | hcumSize   | elapsed   | Tags                                             |
 |---:|:--------------------|:-----------------------|:--------|:-----------|:----------|:-------------------------------------------------|
-|  0 | 2023-04-04 16:30:12 | `WORKDIR /home/jovyan` | 0 B     | 5.0 GB     |           | ['ucsdets/datahub-base-notebook:2023.2-a1a5530'] |
-| 16 | 2023-04-04 17:02:11 | `conda init bash`      | 4.3 kB  | 6.1 GB     | 0s        | ['ucsdets/rstudio-notebook:2023.2-a1a5530']      |
+|  0 | 2023-04-11 19:39:28 | `WORKDIR /home/jovyan` | 0 B     | 5.0 GB     |           | ['ucsdets/datahub-base-notebook:2023.2-2ae22b8'] |
+| 16 | 2023-04-11 20:17:26 | `conda init bash`      | 4.3 kB  | 6.2 GB     | 0s        | ['ucsdets/rstudio-notebook:2023.2-2ae22b8']      |
 
 ## Python Version
 
@@ -21,7 +21,7 @@ Package                       Version
 ----------------------------- -------------------
 aiohttp                       3.8.4
 aiosignal                     1.3.1
-alembic                       1.10.2
+alembic                       1.10.3
 altair                        4.1.0
 anyio                         3.2.1
 appdirs                       1.4.4
@@ -55,7 +55,7 @@ cycler                        0.10.0
 Cython                        0.29.24
 cytoolz                       0.11.0
 dask                          2021.6.2
-debugpy                       1.6.6
+debugpy                       1.6.7
 decorator                     5.0.9
 defusedxml                    0.7.1
 dill                          0.3.4
@@ -76,7 +76,7 @@ HeapDict                      1.0.1
 idna                          3.1
 imagecodecs                   2021.6.8
 imageio                       2.9.0
-importlib-metadata            6.1.0
+importlib-metadata            6.3.0
 iniconfig                     2.0.0
 ipykernel                     6.17.1
 ipympl                        0.7.0
@@ -166,7 +166,7 @@ pyOpenSSL                     20.0.1
 pyparsing                     2.4.7
 pyrsistent                    0.17.3
 PySocks                       1.7.1
-pytest                        7.2.2
+pytest                        7.3.0
 python-dateutil               2.8.2
 python-editor                 1.0.4
 python-json-logger            2.0.7
@@ -174,7 +174,7 @@ pytz                          2021.1
 PyWavelets                    1.1.1
 PyYAML                        5.4.1
 pyzmq                         25.0.2
-rapidfuzz                     2.15.0
+rapidfuzz                     2.15.1
 regex                         2023.3.23
 requests                      2.26.0
 requests-unixsocket           0.2.0
@@ -256,7 +256,7 @@ zipp                          3.5.0
        envs directories : /opt/conda/envs
                           /home/jovyan/.conda/envs
                platform : linux-64
-             user-agent : conda/4.10.2 requests/2.26.0 CPython/3.9.5 Linux/5.15.0-1034-azure ubuntu/20.04.2 glibc/2.31
+             user-agent : conda/4.10.2 requests/2.26.0 CPython/3.9.5 Linux/5.15.0-1035-azure ubuntu/20.04.2 glibc/2.31
                 UID:GID : 1000:100
              netrc file : None
            offline mode : False
@@ -278,7 +278,7 @@ _openmp_mutex             4.5                       1_gnu    conda-forge
 _r-mutex                  1.0.1               anacondar_1    conda-forge
 aiohttp                   3.8.4                    pypi_0    pypi
 aiosignal                 1.3.1                    pypi_0    pypi
-alembic                   1.10.2                   pypi_0    pypi
+alembic                   1.10.3                   pypi_0    pypi
 altair                    4.1.0                      py_1    conda-forge
 anyio                     3.2.1            py39hf3d152e_0    conda-forge
 appdirs                   1.4.4              pyh9f0ad1d_0    conda-forge
@@ -331,7 +331,7 @@ cython                    0.29.24          py39he80948d_0    conda-forge
 cytoolz                   0.11.0           py39h3811e60_3    conda-forge
 dask                      2021.6.2           pyhd8ed1ab_0    conda-forge
 dask-core                 2021.6.2           pyhd8ed1ab_0    conda-forge
-debugpy                   1.6.6                    pypi_0    pypi
+debugpy                   1.6.7                    pypi_0    pypi
 decorator                 5.0.9              pyhd8ed1ab_0    conda-forge
 defusedxml                0.7.1              pyhd8ed1ab_0    conda-forge
 dill                      0.3.4              pyhd8ed1ab_0    conda-forge
@@ -375,7 +375,7 @@ icu                       68.1                 h58526e2_0    conda-forge
 idna                      3.1                pyhd3deb0d_0    conda-forge
 imagecodecs               2021.6.8         py39h44211f0_0    conda-forge
 imageio                   2.9.0                      py_0    conda-forge
-importlib-metadata        6.1.0                    pypi_0    pypi
+importlib-metadata        6.3.0                    pypi_0    pypi
 iniconfig                 2.0.0                    pypi_0    pypi
 ipykernel                 6.17.1                   pypi_0    pypi
 ipympl                    0.7.0              pyhd8ed1ab_0    conda-forge
@@ -529,7 +529,7 @@ pyparsing                 2.4.7              pyh9f0ad1d_0    conda-forge
 pyrsistent                0.17.3           py39h3811e60_2    conda-forge
 pysocks                   1.7.1            py39hf3d152e_3    conda-forge
 pytables                  3.6.1            py39hf6dc253_3    conda-forge
-pytest                    7.2.2                    pypi_0    pypi
+pytest                    7.3.0                    pypi_0    pypi
 python                    3.9.5           h49503c6_0_cpython    conda-forge
 python-dateutil           2.8.2              pyhd8ed1ab_0    conda-forge
 python-editor             1.0.4                      py_0    conda-forge
@@ -747,7 +747,7 @@ r-yaml                    2.2.1             r41hcfec24a_1    conda-forge
 r-yardstick               0.0.8             r41h03ef668_0    conda-forge
 r-zip                     2.2.0             r41hcfec24a_0    conda-forge
 r-zoo                     1.8_9             r41hcfec24a_1    conda-forge
-rapidfuzz                 2.15.0                   pypi_0    pypi
+rapidfuzz                 2.15.1                   pypi_0    pypi
 readline                  8.1                  h46c0cb4_0    conda-forge
 regex                     2023.3.23                pypi_0    pypi
 reproc                    14.2.1               h36c2ea0_0    conda-forge
@@ -872,7 +872,7 @@ debianutils/now 4.9.1 amd64 [installed,local]
 dictionaries-common/now 1.28.1 all [installed,local]
 diffutils/now 1:3.7-3 amd64 [installed,local]
 dirmngr/now 2.2.19-3ubuntu2.2 amd64 [installed,local]
-distro-info-data/now 0.43ubuntu1.11 all [installed,local]
+distro-info-data/now 0.43ubuntu1.12 all [installed,local]
 dpkg-sig/now 0.13.1+nmu4 all [installed,local]
 dpkg/now 1.19.7ubuntu3 amd64 [installed,local]
 dvipng/now 1.15-1.1 amd64 [installed,local]

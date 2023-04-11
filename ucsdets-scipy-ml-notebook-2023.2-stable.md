@@ -1,7 +1,7 @@
-|    | createdAt           | CMD                                                                                                                                                        | hSize   | hcumSize   | elapsed   | Tags                                             |
-|---:|:--------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------|:--------|:-----------|:----------|:-------------------------------------------------|
-|  0 | 2023-04-04 16:30:12 | `WORKDIR /home/jovyan`                                                                                                                                     | 0 B     | 5.0 GB     |           | ['ucsdets/datahub-base-notebook:2023.2-a1a5530'] |
-| 21 | 2023-04-04 16:50:17 | `6 CUDA_VERSION=11.8 LIBNVINFER=7.2.2 LIBNVINFER_MAJOR_VERSION=7 TORCH_AUD_VER=0.9.0 TORCH_VER=1.9.0+cu111 TORCH_VIS_VER=0.10.0+cu111  . /tmp/activate.sh` | 0 B     | 19.6 GB    | 0s        | ['ucsdets/scipy-ml-notebook:2023.2-a1a5530']     |
+|    | createdAt           | CMD                                                                                                                                                        | hSize    | hcumSize   | elapsed   | Tags                                             |
+|---:|:--------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------|:---------|:-----------|:----------|:-------------------------------------------------|
+|  0 | 2023-04-11 19:39:28 | `WORKDIR /home/jovyan`                                                                                                                                     | 0 B      | 5.0 GB     |           | ['ucsdets/datahub-base-notebook:2023.2-2ae22b8'] |
+| 25 | 2023-04-11 20:03:10 | `6 CUDA_VERSION=11.8 LIBNVINFER=7.2.2 LIBNVINFER_MAJOR_VERSION=7 TORCH_AUD_VER=0.9.0 TORCH_VER=1.9.0+cu111 TORCH_VIS_VER=0.10.0+cu111  . /tmp/activate.sh` | 473.7 kB | 19.9 GB    | 0s        | ['ucsdets/scipy-ml-notebook:2023.2-2ae22b8']     |
 
 ## Python Version
 
@@ -20,7 +20,7 @@ Python 3.9.5
 Package                        Version
 ------------------------------ -------------------
 absl-py                        1.4.0
-alembic                        1.10.2
+alembic                        1.10.3
 altair                         4.1.0
 anyio                          3.2.1
 appdirs                        1.4.4
@@ -57,7 +57,7 @@ Cython                         0.29.24
 cytoolz                        0.11.0
 dask                           2021.6.2
 datascience                    0.17.6
-debugpy                        1.6.6
+debugpy                        1.6.7
 decorator                      5.0.9
 defusedxml                     0.7.1
 dill                           0.3.4
@@ -73,7 +73,7 @@ gast                           0.4.0
 gitdb                          4.0.10
 GitPython                      3.1.31
 gmpy2                          2.1.0b5
-google-auth                    2.17.1
+google-auth                    2.17.2
 google-auth-oauthlib           1.0.0
 google-pasta                   0.2.0
 GPUtil                         1.4.0
@@ -84,7 +84,7 @@ HeapDict                       1.0.1
 idna                           3.1
 imagecodecs                    2021.6.8
 imageio                        2.9.0
-importlib-metadata             6.1.0
+importlib-metadata             6.3.0
 iniconfig                      2.0.0
 ipykernel                      6.17.1
 ipympl                         0.7.0
@@ -165,7 +165,7 @@ pickleshare                    0.7.5
 Pillow                         8.3.1
 pip                            21.1.3
 platformdirs                   3.2.0
-plotly                         5.14.0
+plotly                         5.14.1
 pluggy                         1.0.0
 pooch                          1.4.0
 prometheus-client              0.11.0
@@ -185,10 +185,10 @@ pyOpenSSL                      20.0.1
 pyparsing                      2.4.7
 PyQt5                          5.15.9
 PyQt5-Qt5                      5.15.2
-PyQt5-sip                      12.11.1
+PyQt5-sip                      12.12.0
 pyrsistent                     0.17.3
 PySocks                        1.7.1
-pytest                         7.2.2
+pytest                         7.3.0
 python-dateutil                2.8.2
 python-editor                  1.0.4
 python-json-logger             2.0.7
@@ -196,7 +196,7 @@ pytz                           2021.1
 PyWavelets                     1.1.1
 PyYAML                         5.4.1
 pyzmq                          25.0.2
-rapidfuzz                      2.15.0
+rapidfuzz                      2.15.1
 regex                          2023.3.23
 requests                       2.26.0
 requests-oauthlib              1.3.1
@@ -271,6 +271,7 @@ zipp                           3.5.0
 ## CUDA Version
 
 ```
+cuda-nvcc                 11.8.89                       0    nvidia/label/cuda-11.8.0
 cudatoolkit               11.8.0              h37601d7_11    conda-forge
 nccl                      2.14.3.1             h0800d71_0    conda-forge
 nvidia-cudnn-cu11         8.6.0.163                pypi_0    pypi
@@ -302,7 +303,7 @@ nvidia-cudnn-cu11         8.6.0.163                pypi_0    pypi
        envs directories : /opt/conda/envs
                           /home/jovyan/.conda/envs
                platform : linux-64
-             user-agent : conda/4.10.2 requests/2.26.0 CPython/3.9.5 Linux/5.15.0-1034-azure ubuntu/20.04.2 glibc/2.31
+             user-agent : conda/4.10.2 requests/2.26.0 CPython/3.9.5 Linux/5.15.0-1035-azure ubuntu/20.04.2 glibc/2.31
                 UID:GID : 1000:100
              netrc file : None
            offline mode : False
@@ -323,7 +324,7 @@ _libgcc_mutex             0.1                 conda_forge    conda-forge
 _openmp_mutex             4.5                       1_gnu    conda-forge
 _r-mutex                  1.0.1               anacondar_1    conda-forge
 absl-py                   1.4.0                    pypi_0    pypi
-alembic                   1.10.2                   pypi_0    pypi
+alembic                   1.10.3                   pypi_0    pypi
 altair                    4.1.0                      py_1    conda-forge
 anyio                     3.2.1            py39hf3d152e_0    conda-forge
 appdirs                   1.4.4              pyh9f0ad1d_0    conda-forge
@@ -372,6 +373,7 @@ conda                     4.10.2           py39hf3d152e_0    conda-forge
 conda-package-handling    1.7.3            py39h3811e60_0    conda-forge
 configurable-http-proxy   4.5.0           node15_he6ea98c_0    conda-forge
 cryptography              3.4.7            py39hbca0aa6_0    conda-forge
+cuda-nvcc                 11.8.89                       0    nvidia/label/cuda-11.8.0
 cudatoolkit               11.8.0              h37601d7_11    conda-forge
 curl                      7.77.0               hea6ffbf_0    conda-forge
 cycler                    0.10.0                     py_2    conda-forge
@@ -380,7 +382,7 @@ cytoolz                   0.11.0           py39h3811e60_3    conda-forge
 dask                      2021.6.2           pyhd8ed1ab_0    conda-forge
 dask-core                 2021.6.2           pyhd8ed1ab_0    conda-forge
 datascience               0.17.6                   pypi_0    pypi
-debugpy                   1.6.6                    pypi_0    pypi
+debugpy                   1.6.7                    pypi_0    pypi
 decorator                 5.0.9              pyhd8ed1ab_0    conda-forge
 defusedxml                0.7.1              pyhd8ed1ab_0    conda-forge
 dill                      0.3.4              pyhd8ed1ab_0    conda-forge
@@ -412,7 +414,7 @@ gitdb                     4.0.10                   pypi_0    pypi
 gitpython                 3.1.31                   pypi_0    pypi
 gmp                       6.2.1                h58526e2_0    conda-forge
 gmpy2                     2.1.0b5          py39h78fa15d_0    conda-forge
-google-auth               2.17.1                   pypi_0    pypi
+google-auth               2.17.2                   pypi_0    pypi
 google-auth-oauthlib      1.0.0                    pypi_0    pypi
 google-pasta              0.2.0                    pypi_0    pypi
 gputil                    1.4.0                    pypi_0    pypi
@@ -430,7 +432,7 @@ icu                       68.1                 h58526e2_0    conda-forge
 idna                      3.1                pyhd3deb0d_0    conda-forge
 imagecodecs               2021.6.8         py39h44211f0_0    conda-forge
 imageio                   2.9.0                      py_0    conda-forge
-importlib-metadata        6.1.0                    pypi_0    pypi
+importlib-metadata        6.3.0                    pypi_0    pypi
 iniconfig                 2.0.0                    pypi_0    pypi
 ipykernel                 6.17.1                   pypi_0    pypi
 ipympl                    0.7.0              pyhd8ed1ab_0    conda-forge
@@ -574,7 +576,7 @@ pillow                    8.3.1            py39ha612740_0    conda-forge
 pip                       21.1.3             pyhd8ed1ab_0    conda-forge
 pixman                    0.40.0               h36c2ea0_0    conda-forge
 platformdirs              3.2.0                    pypi_0    pypi
-plotly                    5.14.0                   pypi_0    pypi
+plotly                    5.14.1                   pypi_0    pypi
 pluggy                    1.0.0                    pypi_0    pypi
 pooch                     1.4.0              pyhd8ed1ab_0    conda-forge
 prometheus_client         0.11.0             pyhd8ed1ab_0    conda-forge
@@ -595,11 +597,11 @@ pyopenssl                 20.0.1             pyhd8ed1ab_0    conda-forge
 pyparsing                 2.4.7              pyh9f0ad1d_0    conda-forge
 pyqt5                     5.15.9                   pypi_0    pypi
 pyqt5-qt5                 5.15.2                   pypi_0    pypi
-pyqt5-sip                 12.11.1                  pypi_0    pypi
+pyqt5-sip                 12.12.0                  pypi_0    pypi
 pyrsistent                0.17.3           py39h3811e60_2    conda-forge
 pysocks                   1.7.1            py39hf3d152e_3    conda-forge
 pytables                  3.6.1            py39hf6dc253_3    conda-forge
-pytest                    7.2.2                    pypi_0    pypi
+pytest                    7.3.0                    pypi_0    pypi
 python                    3.9.5           h49503c6_0_cpython    conda-forge
 python-dateutil           2.8.2              pyhd8ed1ab_0    conda-forge
 python-editor             1.0.4                      py_0    conda-forge
@@ -817,7 +819,7 @@ r-yaml                    2.2.1             r41hcfec24a_1    conda-forge
 r-yardstick               0.0.8             r41h03ef668_0    conda-forge
 r-zip                     2.2.0             r41hcfec24a_0    conda-forge
 r-zoo                     1.8_9             r41hcfec24a_1    conda-forge
-rapidfuzz                 2.15.0                   pypi_0    pypi
+rapidfuzz                 2.15.1                   pypi_0    pypi
 readline                  8.1                  h46c0cb4_0    conda-forge
 regex                     2023.3.23                pypi_0    pypi
 reproc                    14.2.1               h36c2ea0_0    conda-forge
