@@ -1,8 +1,8 @@
-|    | createdAt           | CMD                                                                                                                                                        | hSize   | hcumSize   | elapsed   | Tags                                                  |
-|---:|:--------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------|:--------|:-----------|:----------|:------------------------------------------------------|
-|  0 | 2021-07-25 17:05:15 | `WORKDIR /home/jovyan`                                                                                                                                     | 0 B     | 4.0 GB     |           | ['jupyter/datascience-notebook:python-3.9.5']         |
-| 21 | 2023-08-18 19:11:17 | `WORKDIR /home/jovyan`                                                                                                                                     | 0 B     | 4.7 GB     | 0s        | ['ghcr.io/ucsd-ets/datascience-notebook:2023.4-main'] |
-| 43 | 2023-08-18 19:34:56 | `6 CUDA_VERSION=11.8 LIBNVINFER=7.2.2 LIBNVINFER_MAJOR_VERSION=7 TORCH_AUD_VER=0.9.0 TORCH_VER=1.9.0+cu111 TORCH_VIS_VER=0.10.0+cu111  . /tmp/activate.sh` | 0 B     | 17.9 GB    | 0s        | ['ghcr.io/ucsd-ets/scipy-ml-notebook:2023.4-main']    |
+|    | createdAt           | CMD                                                                                   | hSize   | hcumSize   | elapsed   | Tags                                                  |
+|---:|:--------------------|:--------------------------------------------------------------------------------------|:--------|:-----------|:----------|:------------------------------------------------------|
+|  0 | 2021-07-25 17:05:15 | `WORKDIR /home/jovyan`                                                                | 0 B     | 4.0 GB     |           | ['jupyter/datascience-notebook:python-3.9.5']         |
+| 21 | 2023-08-18 19:11:17 | `WORKDIR /home/jovyan`                                                                | 0 B     | 4.7 GB     | 0s        | ['ghcr.io/ucsd-ets/datascience-notebook:2023.4-main'] |
+| 42 | 2023-08-20 04:44:25 | `3 CUDA_VERSION=11.8 LIBNVINFER=7.2.2 LIBNVINFER_MAJOR_VERSION=7  . /tmp/activate.sh` | 0 B     | 16.6 GB    | 0s        | ['ghcr.io/ucsd-ets/scipy-ml-notebook:2023.4-main']    |
 
 ## Python Version
 
@@ -49,6 +49,7 @@ chardet                        4.0.0
 charset-normalizer             2.0.0
 click                          8.0.1
 cloudpickle                    1.6.0
+cmake                          3.25.0
 colorama                       0.4.6
 conda                          4.10.2
 conda-package-handling         1.7.3
@@ -68,6 +69,7 @@ entrypoints                    0.3
 env-backup                     0.0.3
 exceptiongroup                 1.1.3
 fastjsonschema                 2.18.0
+filelock                       3.9.0
 flatbuffers                    23.5.26
 folium                         0.14.0
 fqdn                           1.5.1
@@ -124,6 +126,7 @@ jupyterlab-widgets             1.0.0
 keras                          2.13.1
 kiwisolver                     1.3.1
 libclang                       16.0.6
+lit                            15.0.7
 llvmlite                       0.36.0
 locket                         0.2.0
 Mako                           1.1.4
@@ -153,11 +156,8 @@ numba                          0.53.1
 numexpr                        2.7.3
 numpy                          1.22.4
 nvidia-cublas-cu11             11.11.3.6
-nvidia-cublas-cu12             12.2.4.5
-nvidia-cuda-nvrtc-cu12         12.2.128
-nvidia-cuda-runtime-cu12       12.2.128
+nvidia-cuda-runtime-cu11       11.8.89
 nvidia-cudnn-cu11              8.6.0.163
-nvidia-cudnn-cu12              8.9.4.25
 oauthlib                       3.1.1
 olefile                        0.46
 opencv-contrib-python-headless 4.8.0.76
@@ -173,7 +173,7 @@ partd                          1.2.0
 patsy                          0.5.3
 pexpect                        4.8.0
 pickleshare                    0.7.5
-Pillow                         8.3.1
+Pillow                         9.3.0
 pip                            21.1.3
 platformdirs                   3.10.0
 plotly                         5.16.1
@@ -246,9 +246,7 @@ tensorboard-data-server        0.7.1
 tensorflow                     2.13.0
 tensorflow-estimator           2.13.0
 tensorflow-io-gcs-filesystem   0.33.0
-tensorrt                       8.6.1
-tensorrt-bindings              8.6.1
-tensorrt-libs                  8.6.1
+tensorrt                       8.5.3.1
 termcolor                      2.3.0
 terminado                      0.10.1
 testpath                       0.5.0
@@ -258,12 +256,13 @@ timeout-decorator              0.5.0
 tinycss2                       1.2.1
 tomli                          2.0.1
 toolz                          0.11.1
-torch                          1.9.0+cu111
-torchaudio                     0.9.0
-torchvision                    0.10.0+cu111
+torch                          2.0.1+cu118
+torchaudio                     2.0.2+cu118
+torchvision                    0.15.2+cu118
 tornado                        6.3.3
 tqdm                           4.61.2
 traitlets                      5.1.1
+triton                         2.0.0
 typing-extensions              4.5.0
 tzdata                         2023.3
 tzlocal                        2.1
@@ -293,10 +292,8 @@ cuda-nvcc                 11.8.89                       0    nvidia/label/cuda-1
 cuda-version              11.8                 h70ddcb2_2    conda-forge
 cudatoolkit               11.8.0              h4ba93d1_12    conda-forge
 nccl                      2.18.3.1             h12f7317_0    conda-forge
-nvidia-cuda-nvrtc-cu12    12.2.128                 pypi_0    pypi
-nvidia-cuda-runtime-cu12  12.2.128                 pypi_0    pypi
+nvidia-cuda-runtime-cu11  11.8.89                  pypi_0    pypi
 nvidia-cudnn-cu11         8.6.0.163                pypi_0    pypi
-nvidia-cudnn-cu12         8.9.4.25                 pypi_0    pypi
 ```
 
 
@@ -325,7 +322,7 @@ nvidia-cudnn-cu12         8.9.4.25                 pypi_0    pypi
        envs directories : /opt/conda/envs
                           /home/jovyan/.conda/envs
                platform : linux-64
-             user-agent : conda/4.10.2 requests/2.26.0 CPython/3.9.5 Linux/5.15.0-1041-azure ubuntu/20.04.2 glibc/2.31
+             user-agent : conda/4.10.2 requests/2.26.0 CPython/3.9.5 Linux/5.15.0-1042-azure ubuntu/20.04.2 glibc/2.31
                 UID:GID : 1000:100
              netrc file : None
            offline mode : False
@@ -390,6 +387,7 @@ charls                    2.2.0                h9c3ff4c_0    conda-forge
 charset-normalizer        2.0.0              pyhd8ed1ab_0    conda-forge
 click                     8.0.1            py39hf3d152e_0    conda-forge
 cloudpickle               1.6.0                      py_0    conda-forge
+cmake                     3.25.0                   pypi_0    pypi
 colorama                  0.4.6                    pypi_0    pypi
 conda                     4.10.2           py39hf3d152e_0    conda-forge
 conda-package-handling    1.7.3            py39h3811e60_0    conda-forge
@@ -415,6 +413,7 @@ entrypoints               0.3             pyhd8ed1ab_1003    conda-forge
 env-backup                0.0.3                    pypi_0    pypi
 exceptiongroup            1.1.3                    pypi_0    pypi
 fastjsonschema            2.18.0                   pypi_0    pypi
+filelock                  3.9.0                    pypi_0    pypi
 flatbuffers               23.5.26                  pypi_0    pypi
 folium                    0.14.0                   pypi_0    pypi
 font-ttf-dejavu-sans-mono 2.37                 hab24e00_0    conda-forge
@@ -541,6 +540,7 @@ libwebp-base              1.2.0                h7f98852_2    conda-forge
 libxcb                    1.13              h7f98852_1003    conda-forge
 libxml2                   2.9.12               h72842e0_0    conda-forge
 libzopfli                 1.0.3                h9c3ff4c_0    conda-forge
+lit                       15.0.7                   pypi_0    pypi
 llvmlite                  0.36.0           py39h1bbdace_0    conda-forge
 locket                    0.2.0                      py_2    conda-forge
 lz4-c                     1.9.3                h9c3ff4c_0    conda-forge
@@ -578,11 +578,8 @@ numba                     0.53.1           py39h56b8d98_1    conda-forge
 numexpr                   2.7.3            py39hde0f152_0    conda-forge
 numpy                     1.22.4                   pypi_0    pypi
 nvidia-cublas-cu11        11.11.3.6                pypi_0    pypi
-nvidia-cublas-cu12        12.2.4.5                 pypi_0    pypi
-nvidia-cuda-nvrtc-cu12    12.2.128                 pypi_0    pypi
-nvidia-cuda-runtime-cu12  12.2.128                 pypi_0    pypi
+nvidia-cuda-runtime-cu11  11.8.89                  pypi_0    pypi
 nvidia-cudnn-cu11         8.6.0.163                pypi_0    pypi
-nvidia-cudnn-cu12         8.9.4.25                 pypi_0    pypi
 oauthlib                  3.1.1              pyhd8ed1ab_0    conda-forge
 olefile                   0.46               pyh9f0ad1d_1    conda-forge
 openblas                  0.3.15          pthreads_h4748800_1    conda-forge
@@ -605,7 +602,7 @@ pcre                      8.45                 h9c3ff4c_0    conda-forge
 pcre2                     10.37                h032f7d1_0    conda-forge
 pexpect                   4.8.0              pyh9f0ad1d_2    conda-forge
 pickleshare               0.7.5                   py_1003    conda-forge
-pillow                    8.3.1            py39ha612740_0    conda-forge
+pillow                    9.3.0                    pypi_0    pypi
 pip                       21.1.3             pyhd8ed1ab_0    conda-forge
 pixman                    0.40.0               h36c2ea0_0    conda-forge
 platformdirs              3.10.0                   pypi_0    pypi
@@ -898,9 +895,7 @@ tensorboard-data-server   0.7.1                    pypi_0    pypi
 tensorflow                2.13.0                   pypi_0    pypi
 tensorflow-estimator      2.13.0                   pypi_0    pypi
 tensorflow-io-gcs-filesystem 0.33.0                   pypi_0    pypi
-tensorrt                  8.6.1                    pypi_0    pypi
-tensorrt-bindings         8.6.1                    pypi_0    pypi
-tensorrt-libs             8.6.1                    pypi_0    pypi
+tensorrt                  8.5.3.1                  pypi_0    pypi
 termcolor                 2.3.0                    pypi_0    pypi
 terminado                 0.10.1           py39hf3d152e_0    conda-forge
 testpath                  0.5.0              pyhd8ed1ab_0    conda-forge
@@ -912,12 +907,13 @@ tk                        8.6.10               h21135ba_1    conda-forge
 tktable                   2.10                 hb7b940f_3    conda-forge
 tomli                     2.0.1                    pypi_0    pypi
 toolz                     0.11.1                     py_0    conda-forge
-torch                     1.9.0+cu111              pypi_0    pypi
-torchaudio                0.9.0                    pypi_0    pypi
-torchvision               0.10.0+cu111             pypi_0    pypi
+torch                     2.0.1+cu118              pypi_0    pypi
+torchaudio                2.0.2+cu118              pypi_0    pypi
+torchvision               0.15.2+cu118             pypi_0    pypi
 tornado                   6.3.3                    pypi_0    pypi
 tqdm                      4.61.2             pyhd8ed1ab_1    conda-forge
 traitlets                 5.1.1                    pypi_0    pypi
+triton                    2.0.0                    pypi_0    pypi
 typing-extensions         4.5.0                    pypi_0    pypi
 tzdata                    2023.3                   pypi_0    pypi
 tzlocal                   2.1                pyh9f0ad1d_0    conda-forge
