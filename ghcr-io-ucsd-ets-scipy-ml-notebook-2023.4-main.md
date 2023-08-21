@@ -2,7 +2,7 @@
 |---:|:--------------------|:--------------------------------------------------------------------------------------|:--------|:-----------|:----------|:------------------------------------------------------|
 |  0 | 2021-07-25 17:05:15 | `WORKDIR /home/jovyan`                                                                | 0 B     | 4.0 GB     |           | ['jupyter/datascience-notebook:python-3.9.5']         |
 | 21 | 2023-08-18 19:11:17 | `WORKDIR /home/jovyan`                                                                | 0 B     | 4.7 GB     | 0s        | ['ghcr.io/ucsd-ets/datascience-notebook:2023.4-main'] |
-| 42 | 2023-08-20 04:44:25 | `3 CUDA_VERSION=11.8 LIBNVINFER=7.2.2 LIBNVINFER_MAJOR_VERSION=7  . /tmp/activate.sh` | 0 B     | 16.6 GB    | 0s        | ['ghcr.io/ucsd-ets/scipy-ml-notebook:2023.4-main']    |
+| 42 | 2023-08-21 14:23:06 | `3 CUDA_VERSION=11.8 LIBNVINFER=7.2.2 LIBNVINFER_MAJOR_VERSION=7  . /tmp/activate.sh` | 0 B     | 14.8 GB    | 0s        | ['ghcr.io/ucsd-ets/scipy-ml-notebook:2023.4-main']    |
 
 ## Python Version
 
@@ -322,7 +322,7 @@ nvidia-cudnn-cu11         8.6.0.163                pypi_0    pypi
        envs directories : /opt/conda/envs
                           /home/jovyan/.conda/envs
                platform : linux-64
-             user-agent : conda/4.10.2 requests/2.26.0 CPython/3.9.5 Linux/5.15.0-1042-azure ubuntu/20.04.2 glibc/2.31
+             user-agent : conda/4.10.2 requests/2.26.0 CPython/3.9.5 Linux/5.15.0-1041-azure ubuntu/20.04.2 glibc/2.31
                 UID:GID : 1000:100
              netrc file : None
            offline mode : False
