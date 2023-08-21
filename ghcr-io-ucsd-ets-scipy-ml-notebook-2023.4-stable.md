@@ -2,7 +2,7 @@
 |---:|:--------------------|:--------------------------------------------------------------------------------------|:--------|:-----------|:----------|:------------------------------------------------------|
 |  0 | 2021-07-25 17:05:15 | `WORKDIR /home/jovyan`                                                                | 0 B     | 4.0 GB     |           | ['jupyter/datascience-notebook:python-3.9.5']         |
 | 21 | 2023-08-18 19:11:17 | `WORKDIR /home/jovyan`                                                                | 0 B     | 4.7 GB     | 0s        | ['ghcr.io/ucsd-ets/datascience-notebook:2023.4-main'] |
-| 42 | 2023-08-21 14:23:06 | `3 CUDA_VERSION=11.8 LIBNVINFER=7.2.2 LIBNVINFER_MAJOR_VERSION=7  . /tmp/activate.sh` | 0 B     | 14.8 GB    | 0s        | ['ghcr.io/ucsd-ets/scipy-ml-notebook:2023.4-main']    |
+| 42 | 2023-08-21 19:42:25 | `3 CUDA_VERSION=11.8 LIBNVINFER=7.2.2 LIBNVINFER_MAJOR_VERSION=7  . /tmp/activate.sh` | 0 B     | 14.8 GB    | 0s        | ['ghcr.io/ucsd-ets/scipy-ml-notebook:2023.4-main']    |
 
 ## Python Version
 
@@ -26,6 +26,7 @@ altair                         4.1.0
 anyio                          3.2.1
 appdirs                        1.4.4
 argon2-cffi                    20.1.0
+array-record                   0.4.1
 arrow                          1.2.3
 astunparse                     1.6.3
 async-generator                1.10
@@ -64,9 +65,11 @@ decorator                      5.0.9
 defusedxml                     0.7.1
 dill                           0.3.4
 distributed                    2021.6.2
+dm-tree                        0.1.8
 dpkt                           1.9.8
 entrypoints                    0.3
 env-backup                     0.0.3
+etils                          1.4.1
 exceptiongroup                 1.1.3
 fastjsonschema                 2.18.0
 filelock                       3.9.0
@@ -81,6 +84,7 @@ gmpy2                          2.1.0b5
 google-auth                    2.22.0
 google-auth-oauthlib           1.0.0
 google-pasta                   0.2.0
+googleapis-common-protos       1.60.0
 GPUtil                         1.4.0
 greenlet                       1.1.0
 grpcio                         1.57.0
@@ -90,6 +94,7 @@ idna                           3.1
 imagecodecs                    2021.6.8
 imageio                        2.9.0
 importlib-metadata             6.8.0
+importlib-resources            6.0.1
 iniconfig                      2.0.0
 install                        1.3.5
 ipykernel                      6.0.2
@@ -180,6 +185,7 @@ plotly                         5.16.1
 pluggy                         1.2.0
 pooch                          1.4.0
 prometheus-client              0.11.0
+promise                        2.3
 prompt-toolkit                 3.0.19
 protobuf                       3.20.3
 psutil                         5.8.0
@@ -244,8 +250,10 @@ tenacity                       8.2.3
 tensorboard                    2.13.0
 tensorboard-data-server        0.7.1
 tensorflow                     2.13.0
+tensorflow-datasets            4.9.2
 tensorflow-estimator           2.13.0
 tensorflow-io-gcs-filesystem   0.33.0
+tensorflow-metadata            1.14.0
 tensorrt                       8.5.3.1
 termcolor                      2.3.0
 terminado                      0.10.1
@@ -254,6 +262,7 @@ threadpoolctl                  2.2.0
 tifffile                       2021.7.2
 timeout-decorator              0.5.0
 tinycss2                       1.2.1
+toml                           0.10.2
 tomli                          2.0.1
 toolz                          0.11.1
 torch                          2.0.1+cu118
@@ -348,6 +357,7 @@ altair                    4.1.0                      py_1    conda-forge
 anyio                     3.2.1            py39hf3d152e_0    conda-forge
 appdirs                   1.4.4              pyh9f0ad1d_0    conda-forge
 argon2-cffi               20.1.0           py39h3811e60_2    conda-forge
+array-record              0.4.1                    pypi_0    pypi
 arrow                     1.2.3                    pypi_0    pypi
 astunparse                1.6.3                    pypi_0    pypi
 async_generator           1.10                       py_0    conda-forge
@@ -408,9 +418,11 @@ decorator                 5.0.9              pyhd8ed1ab_0    conda-forge
 defusedxml                0.7.1              pyhd8ed1ab_0    conda-forge
 dill                      0.3.4              pyhd8ed1ab_0    conda-forge
 distributed               2021.6.2         py39hf3d152e_0    conda-forge
+dm-tree                   0.1.8                    pypi_0    pypi
 dpkt                      1.9.8                    pypi_0    pypi
 entrypoints               0.3             pyhd8ed1ab_1003    conda-forge
 env-backup                0.0.3                    pypi_0    pypi
+etils                     1.4.1                    pypi_0    pypi
 exceptiongroup            1.1.3                    pypi_0    pypi
 fastjsonschema            2.18.0                   pypi_0    pypi
 filelock                  3.9.0                    pypi_0    pypi
@@ -441,6 +453,7 @@ gmpy2                     2.1.0b5          py39h78fa15d_0    conda-forge
 google-auth               2.22.0                   pypi_0    pypi
 google-auth-oauthlib      1.0.0                    pypi_0    pypi
 google-pasta              0.2.0                    pypi_0    pypi
+googleapis-common-protos  1.60.0                   pypi_0    pypi
 gputil                    1.4.0                    pypi_0    pypi
 graphite2                 1.3.13            h58526e2_1001    conda-forge
 greenlet                  1.1.0            py39he80948d_0    conda-forge
@@ -457,6 +470,7 @@ idna                      3.1                pyhd3deb0d_0    conda-forge
 imagecodecs               2021.6.8         py39h44211f0_0    conda-forge
 imageio                   2.9.0                      py_0    conda-forge
 importlib-metadata        6.8.0                    pypi_0    pypi
+importlib-resources       6.0.1                    pypi_0    pypi
 iniconfig                 2.0.0                    pypi_0    pypi
 install                   1.3.5                    pypi_0    pypi
 ipykernel                 6.0.2            py39hef51801_0    conda-forge
@@ -610,6 +624,7 @@ plotly                    5.16.1                   pypi_0    pypi
 pluggy                    1.2.0                    pypi_0    pypi
 pooch                     1.4.0              pyhd8ed1ab_0    conda-forge
 prometheus_client         0.11.0             pyhd8ed1ab_0    conda-forge
+promise                   2.3                      pypi_0    pypi
 prompt-toolkit            3.0.19             pyha770c72_0    conda-forge
 protobuf                  3.20.3                   pypi_0    pypi
 psutil                    5.8.0            py39h3811e60_1    conda-forge
@@ -893,8 +908,10 @@ tenacity                  8.2.3                    pypi_0    pypi
 tensorboard               2.13.0                   pypi_0    pypi
 tensorboard-data-server   0.7.1                    pypi_0    pypi
 tensorflow                2.13.0                   pypi_0    pypi
+tensorflow-datasets       4.9.2                    pypi_0    pypi
 tensorflow-estimator      2.13.0                   pypi_0    pypi
 tensorflow-io-gcs-filesystem 0.33.0                   pypi_0    pypi
+tensorflow-metadata       1.14.0                   pypi_0    pypi
 tensorrt                  8.5.3.1                  pypi_0    pypi
 termcolor                 2.3.0                    pypi_0    pypi
 terminado                 0.10.1           py39hf3d152e_0    conda-forge
@@ -905,6 +922,7 @@ timeout-decorator         0.5.0                    pypi_0    pypi
 tinycss2                  1.2.1                    pypi_0    pypi
 tk                        8.6.10               h21135ba_1    conda-forge
 tktable                   2.10                 hb7b940f_3    conda-forge
+toml                      0.10.2                   pypi_0    pypi
 tomli                     2.0.1                    pypi_0    pypi
 toolz                     0.11.1                     py_0    conda-forge
 torch                     2.0.1+cu118              pypi_0    pypi
