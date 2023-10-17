@@ -2,7 +2,7 @@
 |---:|:--------------------|:-----------------------|:--------|:-----------|:----------|:------------------------------------------------------|
 |  0 | 2021-07-25 17:05:15 | `WORKDIR /home/jovyan` | 0 B     | 4.0 GB     |           | ['jupyter/datascience-notebook:python-3.9.5']         |
 | 21 | 2023-09-19 04:53:33 | `WORKDIR /home/jovyan` | 0 B     | 4.7 GB     | 0s        | ['ghcr.io/ucsd-ets/datascience-notebook:2023.4-main'] |
-| 34 | 2023-09-19 04:58:43 | `conda init bash`      | 4.3 kB  | 5.9 GB     | 0s        | ['ghcr.io/ucsd-ets/rstudio-notebook:2023.4-main']     |
+| 34 | 2023-10-17 14:40:21 | `conda init bash`      | 4.3 kB  | 5.9 GB     | 0s        | ['ghcr.io/ucsd-ets/rstudio-notebook:2023.4-main']     |
 
 ## Python Version
 
@@ -20,7 +20,7 @@ Python 3.9.5
 ```
 Package                       Version
 ----------------------------- -------------------
-aiohttp                       3.8.5
+aiohttp                       3.8.6
 aiosignal                     1.3.1
 alembic                       1.12.0
 altair                        4.1.0
@@ -104,7 +104,7 @@ jupyter-events                0.7.0
 jupyter-rsession-proxy        2.2.0
 jupyter-server                1.15.6
 jupyter-server-mathjax        0.2.6
-jupyter-server-proxy          4.0.0
+jupyter-server-proxy          4.1.0
 jupyter-server-terminals      0.4.4
 jupyter-telemetry             0.1.0
 jupyterhub                    1.4.1
@@ -275,7 +275,7 @@ zipp                          3.5.0
        envs directories : /opt/conda/envs
                           /home/jovyan/.conda/envs
                platform : linux-64
-             user-agent : conda/4.10.2 requests/2.26.0 CPython/3.9.5 Linux/6.2.0-1011-azure ubuntu/20.04.2 glibc/2.31
+             user-agent : conda/4.10.2 requests/2.26.0 CPython/3.9.5 Linux/6.2.0-1012-azure ubuntu/20.04.2 glibc/2.31
                 UID:GID : 1000:100
              netrc file : None
            offline mode : False
@@ -295,7 +295,7 @@ zipp                          3.5.0
 _libgcc_mutex             0.1                 conda_forge    conda-forge
 _openmp_mutex             4.5                       1_gnu    conda-forge
 _r-mutex                  1.0.1               anacondar_1    conda-forge
-aiohttp                   3.8.5                    pypi_0    pypi
+aiohttp                   3.8.6                    pypi_0    pypi
 aiosignal                 1.3.1                    pypi_0    pypi
 alembic                   1.12.0                   pypi_0    pypi
 altair                    4.1.0                      py_1    conda-forge
@@ -422,7 +422,7 @@ jupyter-events            0.7.0                    pypi_0    pypi
 jupyter-rsession-proxy    2.2.0                    pypi_0    pypi
 jupyter-server            1.15.6                   pypi_0    pypi
 jupyter-server-mathjax    0.2.6                    pypi_0    pypi
-jupyter-server-proxy      4.0.0                    pypi_0    pypi
+jupyter-server-proxy      4.1.0                    pypi_0    pypi
 jupyter-server-terminals  0.4.4                    pypi_0    pypi
 jupyter_client            6.1.12             pyhd8ed1ab_0    conda-forge
 jupyter_telemetry         0.1.0              pyhd8ed1ab_1    conda-forge
@@ -1004,10 +1004,10 @@ libbs2b0/now 3.1.0+dfsg-2.2build1 amd64 [installed,local]
 libbsd0/now 0.10.0-1 amd64 [installed,local]
 libbz2-1.0/now 1.0.8-2 amd64 [installed,local]
 libc-bin/now 2.31-0ubuntu9.2 amd64 [installed,local]
-libc-dev-bin/now 2.31-0ubuntu9.9 amd64 [installed,local]
-libc6-dev/now 2.31-0ubuntu9.9 amd64 [installed,local]
-libc6-i386/now 2.31-0ubuntu9.9 amd64 [installed,local]
-libc6/now 2.31-0ubuntu9.9 amd64 [installed,local]
+libc-dev-bin/now 2.31-0ubuntu9.12 amd64 [installed,local]
+libc6-dev/now 2.31-0ubuntu9.12 amd64 [installed,local]
+libc6-i386/now 2.31-0ubuntu9.12 amd64 [installed,local]
+libc6/now 2.31-0ubuntu9.12 amd64 [installed,local]
 libcaca0/now 0.99.beta19-2.1ubuntu1.20.04.1 amd64 [installed,local]
 libcairo-gobject2/now 1.16.0-4ubuntu1 amd64 [installed,local]
 libcairo2/now 1.16.0-4ubuntu1 amd64 [installed,local]
@@ -1398,7 +1398,7 @@ python3.8-minimal/now 3.8.10-0ubuntu1~20.04.8 amd64 [installed,local]
 python3.8/now 3.8.10-0ubuntu1~20.04.8 amd64 [installed,local]
 python3/now 3.8.2-0ubuntu2 amd64 [installed,local]
 readline-common/now 8.0-4 all [installed,local]
-rstudio-server/now 1.4.1717 amd64 [installed,local]
+rstudio-server/now 2023.09.0+463 amd64 [installed,local]
 rsync/now 3.1.3-8ubuntu0.5 amd64 [installed,local]
 run-one/now 1.17-0ubuntu1 all [installed,local]
 screen/now 4.8.0-1ubuntu0.1 amd64 [installed,local]
