@@ -2,7 +2,7 @@
 |---:|:--------------------|:-----------------------|:--------|:-----------|:----------|:------------------------------------------------------|
 |  0 | 2021-07-25 17:05:15 | `WORKDIR /home/jovyan` | 0 B     | 4.0 GB     |           | ['jupyter/datascience-notebook:python-3.9.5']         |
 | 21 | 2024-01-12 20:57:36 | `WORKDIR /home/jovyan` | 0 B     | 4.7 GB     | 0s        | ['ghcr.io/ucsd-ets/datascience-notebook:2023.4-main'] |
-| 34 | 2024-01-31 00:44:05 | `conda init bash`      | 4.3 kB  | 5.9 GB     | 0s        | ['ghcr.io/ucsd-ets/rstudio-notebook:2023.4-main']     |
+| 34 | 2024-01-31 01:32:55 | `conda init bash`      | 4.3 kB  | 5.9 GB     | 0s        | ['ghcr.io/ucsd-ets/rstudio-notebook:2023.4-main']     |
 
 ## Python Version
 
