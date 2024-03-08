@@ -2,7 +2,7 @@
 |---:|:--------------------|:--------------------------------------------------------------------------------------|:--------|:-----------|:----------|:------------------------------------------------------|
 |  0 | 2021-07-25 17:05:15 | `WORKDIR /home/jovyan`                                                                | 0 B     | 4.0 GB     |           | ['jupyter/datascience-notebook:python-3.9.5']         |
 | 21 | 2024-02-29 20:22:11 | `WORKDIR /home/jovyan`                                                                | 0 B     | 4.9 GB     | 0s        | ['ghcr.io/ucsd-ets/datascience-notebook:2024.2-main'] |
-| 43 | 2024-02-29 20:44:31 | `3 CUDA_VERSION=11.8 LIBNVINFER=7.2.2 LIBNVINFER_MAJOR_VERSION=7  . /tmp/activate.sh` | 0 B     | 15.0 GB    | 0s        | ['ghcr.io/ucsd-ets/scipy-ml-notebook:2024.2-main']    |
+| 43 | 2024-03-08 23:57:27 | `3 CUDA_VERSION=11.8 LIBNVINFER=7.2.2 LIBNVINFER_MAJOR_VERSION=7  . /tmp/activate.sh` | 0 B     | 15.1 GB    | 0s        | ['ghcr.io/ucsd-ets/scipy-ml-notebook:2024.2-main']    |
 
 ## Python Version
 
@@ -21,6 +21,9 @@ Python 3.9.5
 Package                        Version
 ------------------------------ -------------------
 absl-py                        1.4.0
+accelerate                     0.27.2
+aiohttp                        3.9.3
+aiosignal                      1.3.1
 alembic                        1.13.1
 altair                         4.1.0
 anyio                          3.2.1
@@ -30,6 +33,7 @@ array-record                   0.5.0
 arrow                          1.3.0
 astunparse                     1.6.3
 async-generator                1.10
+async-timeout                  4.0.3
 attrs                          23.2.0
 Babel                          2.9.1
 backcall                       0.2.0
@@ -59,10 +63,11 @@ Cython                         0.29.24
 cytoolz                        0.11.0
 dask                           2021.6.2
 datascience                    0.17.6
+datasets                       2.18.0
 debugpy                        1.3.0
 decorator                      5.0.9
 defusedxml                     0.7.1
-dill                           0.3.4
+dill                           0.3.8
 distributed                    2021.6.2
 dm-tree                        0.1.8
 dpkt                           1.9.8
@@ -75,6 +80,7 @@ filelock                       3.9.0
 flatbuffers                    23.5.26
 folium                         0.16.0
 fqdn                           1.5.1
+frozenlist                     1.4.1
 fsspec                         2024.2.0
 gast                           0.4.0
 gitdb                          4.0.11
@@ -89,7 +95,8 @@ greenlet                       1.1.0
 grpcio                         1.62.0
 h5py                           3.3.0
 HeapDict                       1.0.1
-huggingface-hub                0.21.3
+huggingface-cli                0.1
+huggingface-hub                0.21.4
 idna                           3.1
 imagecodecs                    2021.6.8
 imageio                        2.9.0
@@ -143,6 +150,8 @@ mistune                        2.0.5
 mock                           4.0.3
 mpmath                         1.2.1
 msgpack                        1.0.2
+multidict                      6.0.5
+multiprocess                   0.70.16
 nbclassic                      0.3.1
 nbclient                       0.6.3
 nbconvert                      7.2.1
@@ -190,6 +199,7 @@ protobuf                       3.20.3
 psutil                         5.8.0
 ptyprocess                     0.7.0
 pyarrow                        15.0.0
+pyarrow-hotfix                 0.6
 pyasn1                         0.5.1
 pyasn1-modules                 0.3.0
 pycocotools                    2.0.7
@@ -271,9 +281,9 @@ torch                          2.1.2+cu118
 torchaudio                     2.1.2+cu118
 torchvision                    0.16.2+cu118
 tornado                        6.4
-tqdm                           4.61.2
+tqdm                           4.66.2
 traitlets                      5.1.1
-transformers                   4.38.1
+transformers                   4.38.2
 triton                         2.1.0
 types-python-dateutil          2.8.19.20240106
 typing-extensions              4.5.0
@@ -290,7 +300,9 @@ wheel                          0.36.2
 widgetsnbextension             3.5.1
 wrapt                          1.16.0
 xlrd                           2.0.1
+xxhash                         3.4.1
 xyzservices                    2023.10.1
+yarl                           1.9.4
 zict                           2.0.0
 zipp                           3.5.0
 ```
@@ -357,6 +369,9 @@ _libgcc_mutex             0.1                 conda_forge    conda-forge
 _openmp_mutex             4.5                       1_gnu    conda-forge
 _r-mutex                  1.0.1               anacondar_1    conda-forge
 absl-py                   1.4.0                    pypi_0    pypi
+accelerate                0.27.2                   pypi_0    pypi
+aiohttp                   3.9.3                    pypi_0    pypi
+aiosignal                 1.3.1                    pypi_0    pypi
 alembic                   1.13.1                   pypi_0    pypi
 altair                    4.1.0                      py_1    conda-forge
 anyio                     3.2.1            py39hf3d152e_0    conda-forge
@@ -365,6 +380,7 @@ argon2-cffi               20.1.0           py39h3811e60_2    conda-forge
 array-record              0.5.0                    pypi_0    pypi
 arrow                     1.3.0                    pypi_0    pypi
 astunparse                1.6.3                    pypi_0    pypi
+async-timeout             4.0.3                    pypi_0    pypi
 async_generator           1.10                       py_0    conda-forge
 attrs                     23.2.0                   pypi_0    pypi
 babel                     2.9.1              pyh44b312d_0    conda-forge
@@ -417,10 +433,11 @@ cytoolz                   0.11.0           py39h3811e60_3    conda-forge
 dask                      2021.6.2           pyhd8ed1ab_0    conda-forge
 dask-core                 2021.6.2           pyhd8ed1ab_0    conda-forge
 datascience               0.17.6                   pypi_0    pypi
+datasets                  2.18.0                   pypi_0    pypi
 debugpy                   1.3.0            py39he80948d_0    conda-forge
 decorator                 5.0.9              pyhd8ed1ab_0    conda-forge
 defusedxml                0.7.1              pyhd8ed1ab_0    conda-forge
-dill                      0.3.4              pyhd8ed1ab_0    conda-forge
+dill                      0.3.8                    pypi_0    pypi
 distributed               2021.6.2         py39hf3d152e_0    conda-forge
 dm-tree                   0.1.8                    pypi_0    pypi
 dpkt                      1.9.8                    pypi_0    pypi
@@ -442,6 +459,7 @@ fonts-conda-forge         1                             0    conda-forge
 fqdn                      1.5.1                    pypi_0    pypi
 freetype                  2.10.4               h0708190_1    conda-forge
 fribidi                   1.0.10               h36c2ea0_0    conda-forge
+frozenlist                1.4.1                    pypi_0    pypi
 fsspec                    2024.2.0                 pypi_0    pypi
 gast                      0.4.0                    pypi_0    pypi
 gcc_impl_linux-64         9.3.0               h70c0ae5_19    conda-forge
@@ -469,7 +487,8 @@ h5py                      3.3.0           nompi_py39h98ba4bc_100    conda-forge
 harfbuzz                  2.8.2                h83ec7ef_0    conda-forge
 hdf5                      1.10.6          nompi_h6a2412b_1114    conda-forge
 heapdict                  1.0.1                      py_0    conda-forge
-huggingface-hub           0.21.3                   pypi_0    pypi
+huggingface-cli           0.1                      pypi_0    pypi
+huggingface-hub           0.21.4                   pypi_0    pypi
 icu                       68.1                 h58526e2_0    conda-forge
 idna                      3.1                pyhd3deb0d_0    conda-forge
 imagecodecs               2021.6.8         py39h44211f0_0    conda-forge
@@ -576,6 +595,8 @@ mpc                       1.1.0             h04dde30_1009    conda-forge
 mpfr                      4.0.2                he80fd80_1    conda-forge
 mpmath                    1.2.1              pyhd8ed1ab_0    conda-forge
 msgpack-python            1.0.2            py39h1a9c180_1    conda-forge
+multidict                 6.0.5                    pypi_0    pypi
+multiprocess              0.70.16                  pypi_0    pypi
 nbclassic                 0.3.1              pyhd8ed1ab_1    conda-forge
 nbclient                  0.6.3                    pypi_0    pypi
 nbconvert                 7.2.1                    pypi_0    pypi
@@ -635,6 +656,7 @@ psutil                    5.8.0            py39h3811e60_1    conda-forge
 pthread-stubs             0.4               h36c2ea0_1001    conda-forge
 ptyprocess                0.7.0              pyhd3deb0d_0    conda-forge
 pyarrow                   15.0.0                   pypi_0    pypi
+pyarrow-hotfix            0.6                      pypi_0    pypi
 pyasn1                    0.5.1                    pypi_0    pypi
 pyasn1-modules            0.3.0                    pypi_0    pypi
 pycocotools               2.0.7                    pypi_0    pypi
@@ -936,9 +958,9 @@ torch                     2.1.2+cu118              pypi_0    pypi
 torchaudio                2.1.2+cu118              pypi_0    pypi
 torchvision               0.16.2+cu118             pypi_0    pypi
 tornado                   6.4                      pypi_0    pypi
-tqdm                      4.61.2             pyhd8ed1ab_1    conda-forge
+tqdm                      4.66.2                   pypi_0    pypi
 traitlets                 5.1.1                    pypi_0    pypi
-transformers              4.38.1                   pypi_0    pypi
+transformers              4.38.2                   pypi_0    pypi
 triton                    2.1.0                    pypi_0    pypi
 types-python-dateutil     2.8.19.20240106          pypi_0    pypi
 typing-extensions         4.5.0                    pypi_0    pypi
@@ -968,9 +990,11 @@ xorg-libxt                1.2.1                h7f98852_2    conda-forge
 xorg-renderproto          0.11.1            h7f98852_1002    conda-forge
 xorg-xextproto            7.3.0             h7f98852_1002    conda-forge
 xorg-xproto               7.0.31            h7f98852_1007    conda-forge
+xxhash                    3.4.1                    pypi_0    pypi
 xyzservices               2023.10.1                pypi_0    pypi
 xz                        5.2.5                h516909a_1    conda-forge
 yaml                      0.2.5                h516909a_0    conda-forge
+yarl                      1.9.4                    pypi_0    pypi
 zeromq                    4.3.4                h9c3ff4c_0    conda-forge
 zfp                       0.5.5                h9c3ff4c_5    conda-forge
 zict                      2.0.0                      py_0    conda-forge
