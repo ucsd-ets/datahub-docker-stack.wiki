@@ -1,7 +1,7 @@
 |    | createdAt           | CMD                    | hSize   | hcumSize   | elapsed   | Tags                                                  |
 |---:|:--------------------|:-----------------------|:--------|:-----------|:----------|:------------------------------------------------------|
 |  0 | 2021-07-25 17:05:15 | `WORKDIR /home/jovyan` | 0 B     | 4.0 GB     |           | ['jupyter/datascience-notebook:python-3.9.5']         |
-| 21 | 2024-02-29 20:22:11 | `WORKDIR /home/jovyan` | 0 B     | 4.9 GB     | 0s        | ['ghcr.io/ucsd-ets/datascience-notebook:2024.2-main'] |
+| 21 | 2024-03-14 22:34:47 | `WORKDIR /home/jovyan` | 0 B     | 4.9 GB     | 0s        | ['ghcr.io/ucsd-ets/datascience-notebook:2024.2-main'] |
 
 ## Python Version
 
@@ -154,7 +154,7 @@ pickleshare                   0.7.5
 Pillow                        8.3.1
 pip                           21.1.3
 platformdirs                  4.2.0
-plotly                        5.19.0
+plotly                        5.20.0
 pluggy                        1.4.0
 pooch                         1.4.0
 prometheus-client             0.11.0
@@ -168,6 +168,7 @@ pycparser                     2.20
 pycurl                        7.43.0.6
 Pygments                      2.9.0
 PyJWT                         2.1.0
+pynndescent                   0.5.11
 pyOpenSSL                     20.0.1
 pyparsing                     2.4.7
 pyrsistent                    0.17.3
@@ -226,6 +227,7 @@ types-python-dateutil         2.8.19.20240106
 typing-extensions             4.10.0
 tzdata                        2024.1
 tzlocal                       2.1
+umap-learn                    0.5.5
 uri-template                  1.3.0
 urllib3                       1.26.6
 wcwidth                       0.2.5
@@ -268,7 +270,7 @@ zipp                          3.5.0
        envs directories : /opt/conda/envs
                           /home/jovyan/.conda/envs
                platform : linux-64
-             user-agent : conda/4.10.2 requests/2.26.0 CPython/3.9.5 Linux/6.5.0-1015-azure ubuntu/20.04.2 glibc/2.31
+             user-agent : conda/4.10.2 requests/2.26.0 CPython/3.9.5 Linux/6.5.0-1016-azure ubuntu/20.04.2 glibc/2.31
                 UID:GID : 1000:100
              netrc file : None
            offline mode : False
@@ -527,7 +529,7 @@ pillow                    8.3.1            py39ha612740_0    conda-forge
 pip                       21.1.3             pyhd8ed1ab_0    conda-forge
 pixman                    0.40.0               h36c2ea0_0    conda-forge
 platformdirs              4.2.0                    pypi_0    pypi
-plotly                    5.19.0                   pypi_0    pypi
+plotly                    5.20.0                   pypi_0    pypi
 pluggy                    1.4.0                    pypi_0    pypi
 pooch                     1.4.0              pyhd8ed1ab_0    conda-forge
 prometheus_client         0.11.0             pyhd8ed1ab_0    conda-forge
@@ -542,6 +544,7 @@ pycparser                 2.20               pyh9f0ad1d_2    conda-forge
 pycurl                    7.43.0.6         py39h72e3413_1    conda-forge
 pygments                  2.9.0              pyhd8ed1ab_0    conda-forge
 pyjwt                     2.1.0              pyhd8ed1ab_0    conda-forge
+pynndescent               0.5.11                   pypi_0    pypi
 pyopenssl                 20.0.1             pyhd8ed1ab_0    conda-forge
 pyparsing                 2.4.7              pyh9f0ad1d_0    conda-forge
 pyrsistent                0.17.3           py39h3811e60_2    conda-forge
@@ -820,6 +823,7 @@ types-python-dateutil     2.8.19.20240106          pypi_0    pypi
 typing-extensions         4.10.0                   pypi_0    pypi
 tzdata                    2024.1                   pypi_0    pypi
 tzlocal                   2.1                pyh9f0ad1d_0    conda-forge
+umap-learn                0.5.5                    pypi_0    pypi
 unixodbc                  2.3.9                hb166930_0    conda-forge
 uri-template              1.3.0                    pypi_0    pypi
 urllib3                   1.26.6             pyhd8ed1ab_0    conda-forge
