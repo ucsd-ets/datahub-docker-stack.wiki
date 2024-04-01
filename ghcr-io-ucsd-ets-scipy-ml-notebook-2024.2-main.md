@@ -2,7 +2,7 @@
 |---:|:--------------------|:--------------------------------------------------------------------------------------|:--------|:-----------|:----------|:------------------------------------------------------|
 |  0 | 2021-07-25 17:05:15 | `WORKDIR /home/jovyan`                                                                | 0 B     | 4.0 GB     |           | ['jupyter/datascience-notebook:python-3.9.5']         |
 | 21 | 2024-03-14 22:34:47 | `WORKDIR /home/jovyan`                                                                | 0 B     | 4.9 GB     | 0s        | ['ghcr.io/ucsd-ets/datascience-notebook:2024.2-main'] |
-| 43 | 2024-03-14 22:54:58 | `3 CUDA_VERSION=11.8 LIBNVINFER=7.2.2 LIBNVINFER_MAJOR_VERSION=7  . /tmp/activate.sh` | 0 B     | 15.1 GB    | 0s        | ['ghcr.io/ucsd-ets/scipy-ml-notebook:2024.2-main']    |
+| 43 | 2024-04-01 23:33:01 | `3 CUDA_VERSION=11.8 LIBNVINFER=7.2.2 LIBNVINFER_MAJOR_VERSION=7  . /tmp/activate.sh` | 0 B     | 15.1 GB    | 0s        | ['ghcr.io/ucsd-ets/scipy-ml-notebook:2024.2-main']    |
 
 ## Python Version
 
@@ -96,7 +96,7 @@ grpcio                         1.62.1
 h5py                           3.3.0
 HeapDict                       1.0.1
 huggingface-cli                0.1
-huggingface-hub                0.21.4
+huggingface-hub                0.22.2
 idna                           3.1
 imagecodecs                    2021.6.8
 imageio                        2.9.0
@@ -273,6 +273,7 @@ testpath                       0.5.0
 threadpoolctl                  2.2.0
 tifffile                       2021.7.2
 timeout-decorator              0.5.0
+timm                           0.9.16
 tinycss2                       1.2.1
 tokenizers                     0.15.2
 toml                           0.10.2
@@ -284,7 +285,7 @@ torchvision                    0.16.2+cu118
 tornado                        6.4
 tqdm                           4.66.2
 traitlets                      5.1.1
-transformers                   4.38.2
+transformers                   4.39.2
 triton                         2.1.0
 types-python-dateutil          2.8.19.20240106
 typing-extensions              4.5.0
@@ -490,7 +491,7 @@ harfbuzz                  2.8.2                h83ec7ef_0    conda-forge
 hdf5                      1.10.6          nompi_h6a2412b_1114    conda-forge
 heapdict                  1.0.1                      py_0    conda-forge
 huggingface-cli           0.1                      pypi_0    pypi
-huggingface-hub           0.21.4                   pypi_0    pypi
+huggingface-hub           0.22.2                   pypi_0    pypi
 icu                       68.1                 h58526e2_0    conda-forge
 idna                      3.1                pyhd3deb0d_0    conda-forge
 imagecodecs               2021.6.8         py39h44211f0_0    conda-forge
@@ -950,6 +951,7 @@ testpath                  0.5.0              pyhd8ed1ab_0    conda-forge
 threadpoolctl             2.2.0              pyh8a188c0_0    conda-forge
 tifffile                  2021.7.2           pyhd8ed1ab_0    conda-forge
 timeout-decorator         0.5.0                    pypi_0    pypi
+timm                      0.9.16                   pypi_0    pypi
 tinycss2                  1.2.1                    pypi_0    pypi
 tk                        8.6.10               h21135ba_1    conda-forge
 tktable                   2.10                 hb7b940f_3    conda-forge
@@ -963,7 +965,7 @@ torchvision               0.16.2+cu118             pypi_0    pypi
 tornado                   6.4                      pypi_0    pypi
 tqdm                      4.66.2                   pypi_0    pypi
 traitlets                 5.1.1                    pypi_0    pypi
-transformers              4.38.2                   pypi_0    pypi
+transformers              4.39.2                   pypi_0    pypi
 triton                    2.1.0                    pypi_0    pypi
 types-python-dateutil     2.8.19.20240106          pypi_0    pypi
 typing-extensions         4.5.0                    pypi_0    pypi
