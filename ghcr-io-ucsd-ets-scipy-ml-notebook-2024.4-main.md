@@ -2,7 +2,7 @@
 |---:|:--------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:---------|:-----------|:----------|:-------------------------------------------------------|
 |  0 | 2024-04-19 10:33:37 | `RUN  mamba install --yes     'r-base'     'r-caret'     'r-crayon'     'r-devtools'     'r-e1071'     'r-forecast'     'r-hexbin'     'r-htmltools'     'r-htmlwidgets'     'r-irkernel'     'r-nycflights13'     'r-randomforest'     'r-rcurl'     'r-rmarkdown'     'r-rodbc'     'r-rsqlite'     'r-shiny'     'r-tidymodels'     'r-tidyverse'     'rpy2'     'unixodbc' &&     mamba clean --all -f -y &&     fix-permissions "${CONDA_DIR}" &&     fix-permissions "/home/${NB_USER}" # buildkit` | 932.6 MB | 5.8 GB     |           | ['quay.io/jupyter/datascience-notebook:python-3.11.8'] |
 | 27 | 2024-08-26 22:36:52 | `WORKDIR /home/jovyan`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    | 0 B      | 6.5 GB     | 0s        | ['ghcr.io/ucsd-ets/datascience-notebook:2024.4-main']  |
-| 51 | 2024-08-26 22:58:39 | `9 CUDA_VERSION=12.0 CUDNN_VERSION=8.9.2.26 KERAS_VERSION=2.15.0 LIBNVINFER=7.2.2 LIBNVINFER_MAJOR_VERSION=7 PROTOBUF_VERSION=3.20.3 TENSORFLOW_VERSION=2.15.0 TENSORRT_VERSION=8.6.1 TORCH_VERSION=2.2.1  . /tmp/activate.sh`                                                                                                                                                                                                                                                                            | 0 B      | 22.3 GB    | 1s        | ['ghcr.io/ucsd-ets/scipy-ml-notebook:2024.4-main']     |
+| 51 | 2024-08-27 22:08:28 | `9 CUDA_VERSION=12.0 CUDNN_VERSION=8.9.2.26 KERAS_VERSION=2.15.0 LIBNVINFER=7.2.2 LIBNVINFER_MAJOR_VERSION=7 PROTOBUF_VERSION=3.20.3 TENSORFLOW_VERSION=2.15.0 TENSORRT_VERSION=8.6.1 TORCH_VERSION=2.2.1  . /tmp/activate.sh`                                                                                                                                                                                                                                                                            | 0 B      | 22.3 GB    | 1s        | ['ghcr.io/ucsd-ets/scipy-ml-notebook:2024.4-main']     |
 
 ## Python Version
 
@@ -100,7 +100,7 @@ gmpy2                          2.1.2
 google-auth                    2.34.0
 google-auth-oauthlib           1.2.1
 google-pasta                   0.2.0
-googleapis-common-protos       1.64.0
+googleapis-common-protos       1.65.0
 GPUtil                         1.4.0
 greenlet                       3.0.3
 grpcio                         1.66.0
@@ -656,7 +656,7 @@ gmpy2                     2.1.2           py311h6a5fa03_1    conda-forge
 google-auth               2.34.0                   pypi_0    pypi
 google-auth-oauthlib      1.2.1                    pypi_0    pypi
 google-pasta              0.2.0                    pypi_0    pypi
-googleapis-common-protos  1.64.0                   pypi_0    pypi
+googleapis-common-protos  1.65.0                   pypi_0    pypi
 gputil                    1.4.0              pyh9f0ad1d_0    conda-forge
 graphite2                 1.3.13            h59595ed_1003    conda-forge
 greenlet                  3.0.3           py311hb755f60_0    conda-forge
