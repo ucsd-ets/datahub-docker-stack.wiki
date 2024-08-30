@@ -1,6 +1,6 @@
 # Changelog
 ## New Features
-**We have moved from Notebook 6 to JupyterLab!** Please read this KB document to learn more: [https://support.ucsd.edu/services?id=kb_article_view&sysparm_article=KB0035185](https://support.ucsd.edu/services?id=kb_article_view&sysparm_article=KB0035185)
+**We have moved from Notebook 6 to JupyterLab!** Please read this KB document to learn more about JupyterLab: [https://support.ucsd.edu/services?id=kb_article_view&sysparm_article=KB0035185](https://support.ucsd.edu/services?id=kb_article_view&sysparm_article=KB0035185)
 
 ## Package Upgrades
 * **Python 3.9 -> 3.11**
