@@ -1,7 +1,7 @@
 |    | createdAt           | CMD                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       | hSize    | hcumSize   | elapsed   | Tags                                                   |
 |---:|:--------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:---------|:-----------|:----------|:-------------------------------------------------------|
 |  0 | 2024-04-19 10:33:37 | `RUN  mamba install --yes     'r-base'     'r-caret'     'r-crayon'     'r-devtools'     'r-e1071'     'r-forecast'     'r-hexbin'     'r-htmltools'     'r-htmlwidgets'     'r-irkernel'     'r-nycflights13'     'r-randomforest'     'r-rcurl'     'r-rmarkdown'     'r-rodbc'     'r-rsqlite'     'r-shiny'     'r-tidymodels'     'r-tidyverse'     'rpy2'     'unixodbc' &&     mamba clean --all -f -y &&     fix-permissions "${CONDA_DIR}" &&     fix-permissions "/home/${NB_USER}" # buildkit` | 932.6 MB | 5.8 GB     |           | ['quay.io/jupyter/datascience-notebook:python-3.11.8'] |
-| 27 | 2024-09-17 00:59:00 | `WORKDIR /home/jovyan`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    | 0 B      | 7.4 GB     | 0s        | ['ghcr.io/ucsd-ets/datascience-notebook:2024.4-main']  |
+| 27 | 2024-09-17 21:15:54 | `WORKDIR /home/jovyan`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    | 0 B      | 7.4 GB     | 0s        | ['ghcr.io/ucsd-ets/datascience-notebook:2024.4-main']  |
 
 ## Python Version
 
@@ -184,7 +184,7 @@ pillow                    10.4.0
 pip                       24.0
 pkgutil_resolve_name      1.3.10
 platformdirs              4.2.0
-plotly                    5.23.0
+plotly                    5.24.1
 pluggy                    1.5.0
 prometheus_client         0.20.0
 prompt-toolkit            3.0.42
@@ -204,7 +204,7 @@ pynndescent               0.5.13
 pyOpenSSL                 24.0.0
 pyparsing                 3.1.2
 PySocks                   1.7.1
-pytest                    8.3.2
+pytest                    8.3.3
 python-dateutil           2.9.0
 python-json-logger        2.0.7
 pytz                      2024.1
@@ -213,7 +213,7 @@ PyYAML                    6.0.1
 pyzmq                     26.0.0
 rapidfuzz                 3.9.7
 referencing               0.34.0
-regex                     2024.7.24
+regex                     2024.9.11
 requests                  2.31.0
 rfc3339-validator         0.1.4
 rfc3986-validator         0.1.1
@@ -651,7 +651,7 @@ pip                       24.0               pyhd8ed1ab_0    conda-forge
 pixman                    0.43.2               h59595ed_0    conda-forge
 pkgutil-resolve-name      1.3.10             pyhd8ed1ab_1    conda-forge
 platformdirs              4.2.0              pyhd8ed1ab_0    conda-forge
-plotly                    5.23.0             pyhd8ed1ab_0    conda-forge
+plotly                    5.24.1             pyhd8ed1ab_0    conda-forge
 pluggy                    1.5.0              pyhd8ed1ab_0    conda-forge
 prometheus_client         0.20.0             pyhd8ed1ab_0    conda-forge
 prompt-toolkit            3.0.42             pyha770c72_0    conda-forge
@@ -674,7 +674,7 @@ pyopenssl                 24.0.0             pyhd8ed1ab_0    conda-forge
 pyparsing                 3.1.2              pyhd8ed1ab_0    conda-forge
 pysocks                   1.7.1              pyha2e5f31_6    conda-forge
 pytables                  3.9.2           py311h3e8b7c9_2    conda-forge
-pytest                    8.3.2              pyhd8ed1ab_0    conda-forge
+pytest                    8.3.3              pyhd8ed1ab_0    conda-forge
 python                    3.11.9          hb806964_0_cpython    conda-forge
 python-dateutil           2.9.0              pyhd8ed1ab_0    conda-forge
 python-fastjsonschema     2.19.1             pyhd8ed1ab_0    conda-forge
@@ -922,7 +922,7 @@ rdma-core                 51.0                 hd3aeb46_0    conda-forge
 re2                       2023.09.01           h7f4b329_2    conda-forge
 readline                  8.2                  h8228510_1    conda-forge
 referencing               0.34.0             pyhd8ed1ab_0    conda-forge
-regex                     2024.7.24       py311h61187de_0    conda-forge
+regex                     2024.9.11       py311h9ecbd09_0    conda-forge
 reproc                    14.2.4.post0         hd590300_1    conda-forge
 reproc-cpp                14.2.4.post0         h59595ed_1    conda-forge
 requests                  2.31.0             pyhd8ed1ab_0    conda-forge
@@ -1031,8 +1031,8 @@ WARNING: apt does not have a stable CLI interface. Use with caution in scripts.
 
 Listing...
 adduser/now 3.118ubuntu5 all [installed,local]
-apt-utils/now 2.4.12 amd64 [installed,local]
-apt/now 2.4.12 amd64 [installed,local]
+apt-utils/now 2.4.13 amd64 [installed,local]
+apt/now 2.4.13 amd64 [installed,local]
 base-files/now 12ubuntu4.6 amd64 [installed,local]
 base-passwd/now 3.5.52build1 amd64 [installed,local]
 bash/now 5.1-6ubuntu1.1 amd64 [installed,local]
@@ -1050,7 +1050,7 @@ cmake/now 3.22.1-1ubuntu1.22.04.2 amd64 [installed,local]
 coreutils/now 8.32-4.1ubuntu1.2 amd64 [installed,local]
 cpp-11/now 11.4.0-1ubuntu1~22.04 amd64 [installed,local]
 cpp/now 4:11.2.0-1ubuntu1 amd64 [installed,local]
-curl/now 7.81.0-1ubuntu1.17 amd64 [installed,local]
+curl/now 7.81.0-1ubuntu1.18 amd64 [installed,local]
 dash/now 0.5.11+git20210903+057cd650a4ed-3build1 amd64 [installed,local]
 debconf/now 1.5.79ubuntu1 all [installed,local]
 debianutils/now 5.5-1ubuntu2 amd64 [installed,local]
@@ -1104,7 +1104,7 @@ libacl1/now 2.3.1-1 amd64 [installed,local]
 libaom3/now 3.3.0-1 amd64 [installed,local]
 libapache-pom-java/now 18-1 all [installed,local]
 libapparmor1/now 3.0.4-2ubuntu2.3 amd64 [installed,local]
-libapt-pkg6.0/now 2.4.12 amd64 [installed,local]
+libapt-pkg6.0/now 2.4.13 amd64 [installed,local]
 libarchive13/now 3.6.0-1ubuntu1.1 amd64 [installed,local]
 libasan6/now 11.4.0-1ubuntu1~22.04 amd64 [installed,local]
 libasound2-data/now 1.2.6.1-1ubuntu1 all [installed,local]
@@ -1160,7 +1160,7 @@ libctf-nobfd0/now 2.38-4ubuntu2.6 amd64 [installed,local]
 libctf0/now 2.38-4ubuntu2.6 amd64 [installed,local]
 libcups2/now 2.4.1op1-1ubuntu4.8 amd64 [installed,local]
 libcurl3-gnutls/now 7.81.0-1ubuntu1.16 amd64 [installed,local]
-libcurl4/now 7.81.0-1ubuntu1.17 amd64 [installed,local]
+libcurl4/now 7.81.0-1ubuntu1.18 amd64 [installed,local]
 libdatrie1/now 0.2.13-2 amd64 [installed,local]
 libdav1d5/now 0.9.2-1 amd64 [installed,local]
 libdb5.3/now 5.3.28+dfsg1-0.8ubuntu3 amd64 [installed,local]
@@ -1302,9 +1302,9 @@ libpsl5/now 0.21.0-1.2build2 amd64 [installed,local]
 libptexenc1/now 2021.20210626.59705-1ubuntu0.2 amd64 [installed,local]
 libpulse0/now 1:15.99.1+dfsg1-1ubuntu2.2 amd64 [installed,local]
 libpython3-stdlib/now 3.10.6-1~22.04 amd64 [installed,local]
-libpython3.10-minimal/now 3.10.12-1~22.04.5 amd64 [installed,local]
-libpython3.10-stdlib/now 3.10.12-1~22.04.5 amd64 [installed,local]
-libpython3.10/now 3.10.12-1~22.04.5 amd64 [installed,local]
+libpython3.10-minimal/now 3.10.12-1~22.04.6 amd64 [installed,local]
+libpython3.10-stdlib/now 3.10.12-1~22.04.6 amd64 [installed,local]
+libpython3.10/now 3.10.12-1~22.04.6 amd64 [installed,local]
 libquadmath0/now 12.3.0-1ubuntu1~22.04 amd64 [installed,local]
 librabbitmq4/now 0.10.0-1ubuntu2 amd64 [installed,local]
 libraw1394-11/now 2.1.2-2build2 amd64 [installed,local]
@@ -1446,6 +1446,7 @@ nano-tiny/now 6.2-1 amd64 [installed,local]
 nano/now 6.2-1 amd64 [installed,local]
 ncurses-base/now 6.3-2ubuntu0.1 all [installed,local]
 ncurses-bin/now 6.3-2ubuntu0.1 amd64 [installed,local]
+netcat-openbsd/now 1.218-4ubuntu1 amd64 [installed,local]
 ocl-icd-libopencl1/now 2.2.14-3 amd64 [installed,local]
 openssh-client/now 1:8.9p1-3ubuntu0.10 amd64 [installed,local]
 openssh-server/now 1:8.9p1-3ubuntu0.10 amd64 [installed,local]
@@ -1466,8 +1467,8 @@ poppler-data/now 0.4.11-1 all [installed,local]
 preview-latex-style/now 12.2-1ubuntu1 all [installed,local]
 procps/now 2:3.3.17-6ubuntu2.1 amd64 [installed,local]
 python3-minimal/now 3.10.6-1~22.04 amd64 [installed,local]
-python3.10-minimal/now 3.10.12-1~22.04.5 amd64 [installed,local]
-python3.10/now 3.10.12-1~22.04.5 amd64 [installed,local]
+python3.10-minimal/now 3.10.12-1~22.04.6 amd64 [installed,local]
+python3.10/now 3.10.12-1~22.04.6 amd64 [installed,local]
 python3/now 3.10.6-1~22.04 amd64 [installed,local]
 readline-common/now 8.1.2-1 all [installed,local]
 rpcsvc-proto/now 1.4.2-0ubuntu6 amd64 [installed,local]
@@ -1502,10 +1503,10 @@ ucf/now 3.0043 all [installed,local]
 unzip/now 6.0-26ubuntu3.2 amd64 [installed,local]
 usrmerge/now 25ubuntu2 all [installed,local]
 util-linux/now 2.37.2-4ubuntu3.4 amd64 [installed,local]
-vim-common/now 2:8.2.3995-1ubuntu2.17 all [installed,local]
-vim-runtime/now 2:8.2.3995-1ubuntu2.17 all [installed,local]
-vim-tiny/now 2:8.2.3995-1ubuntu2.17 amd64 [installed,local]
-vim/now 2:8.2.3995-1ubuntu2.17 amd64 [installed,local]
+vim-common/now 2:8.2.3995-1ubuntu2.18 all [installed,local]
+vim-runtime/now 2:8.2.3995-1ubuntu2.18 all [installed,local]
+vim-tiny/now 2:8.2.3995-1ubuntu2.18 amd64 [installed,local]
+vim/now 2:8.2.3995-1ubuntu2.18 amd64 [installed,local]
 wget/now 1.21.2-2ubuntu1.1 amd64 [installed,local]
 x11-common/now 1:7.7+23ubuntu2 all [installed,local]
 xclip/now 0.13-2 amd64 [installed,local]
