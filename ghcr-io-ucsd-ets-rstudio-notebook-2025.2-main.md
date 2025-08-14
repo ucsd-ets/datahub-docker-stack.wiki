@@ -295,7 +295,7 @@ zstandard                 0.23.0
        virtual packages : __archspec=1=skylake_avx512
                           __conda=24.3.0=0
                           __glibc=2.35=0
-                          __linux=6.1.72=0
+                          __linux=6.1.147=0
                           __unix=0=0
        base environment : /opt/conda  (writable)
       conda av data dir : /opt/conda/etc/conda
@@ -307,7 +307,7 @@ zstandard                 0.23.0
        envs directories : /opt/conda/envs
                           /home/jovyan/.conda/envs
                platform : linux-64
-             user-agent : conda/24.3.0 requests/2.31.0 CPython/3.11.9 Linux/6.1.72-96.166.amzn2023.x86_64 ubuntu/22.04.4 glibc/2.35 solver/libmamba conda-libmamba-solver/24.1.0 libmambapy/1.5.8
+             user-agent : conda/24.3.0 requests/2.31.0 CPython/3.11.9 Linux/6.1.147-172.266.amzn2023.x86_64 ubuntu/22.04.4 glibc/2.35 solver/libmamba conda-libmamba-solver/24.1.0 libmambapy/1.5.8
                 UID:GID : 1000:100
              netrc file : None
            offline mode : False
