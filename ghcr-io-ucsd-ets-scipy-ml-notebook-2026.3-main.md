@@ -1,8 +1,8 @@
 |    | createdAt           | CMD                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       | hSize    | hcumSize   | elapsed   | Tags                                                   |
 |---:|:--------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:---------|:-----------|:----------|:-------------------------------------------------------|
 |  0 | 2024-04-19 10:33:37 | `RUN  mamba install --yes     'r-base'     'r-caret'     'r-crayon'     'r-devtools'     'r-e1071'     'r-forecast'     'r-hexbin'     'r-htmltools'     'r-htmlwidgets'     'r-irkernel'     'r-nycflights13'     'r-randomforest'     'r-rcurl'     'r-rmarkdown'     'r-rodbc'     'r-rsqlite'     'r-shiny'     'r-tidymodels'     'r-tidyverse'     'rpy2'     'unixodbc' &&     mamba clean --all -f -y &&     fix-permissions "${CONDA_DIR}" &&     fix-permissions "/home/${NB_USER}" # buildkit` | 932.6 MB | 5.8 GB     |           | ['quay.io/jupyter/datascience-notebook:python-3.11.8'] |
-| 26 | 2026-05-27 19:16:15 | `WORKDIR /home/jovyan`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    | 0 B      | 7.1 GB     | 0s        | ['ghcr.io/ucsd-ets/datascience-notebook:2026.3-main']  |
-| 44 | 2026-05-27 19:31:40 | `10 CUDA_VERSION=12.6 CUDNN_VERSION=9.5.1.17 KERAS_VERSION=3.9.0 LIBNVINFER=7.2.2 LIBNVINFER_MAJOR_VERSION=7 PROTOBUF_VERSION=3.20.3 TENSORFLOW_VERSION=2.18.0 TENSORRT_VERSION=10.7.0 TF_KERAS_VERSION=2.18.0 TORCH_VERSION=2.6.0  . /tmp/activate.sh`                                                                                                                                                                                                                                                   | 1.6 kB   | 18.1 GB    | 1s        | ['ghcr.io/ucsd-ets/scipy-ml-notebook:2026.3-main']     |
+| 26 | 2026-05-29 17:25:20 | `WORKDIR /home/jovyan`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    | 0 B      | 7.1 GB     | 0s        | ['ghcr.io/ucsd-ets/datascience-notebook:2026.3-main']  |
+| 44 | 2026-05-29 17:45:41 | `10 CUDA_VERSION=12.6 CUDNN_VERSION=9.5.1.17 KERAS_VERSION=3.9.0 LIBNVINFER=7.2.2 LIBNVINFER_MAJOR_VERSION=7 PROTOBUF_VERSION=3.20.3 TENSORFLOW_VERSION=2.18.0 TENSORRT_VERSION=10.7.0 TF_KERAS_VERSION=2.18.0 TORCH_VERSION=2.6.0  . /tmp/activate.sh`                                                                                                                                                                                                                                                   | 1.6 kB   | 18.1 GB    | 1s        | ['ghcr.io/ucsd-ets/scipy-ml-notebook:2026.3-main']     |
 
 ## Python Version
 
@@ -113,7 +113,7 @@ hf-xet                         1.5.0
 hpack                          4.0.0
 httpcore                       1.0.5
 httpx                          0.27.0
-huggingface_hub                1.16.4
+huggingface_hub                1.17.0
 hyperframe                     6.0.1
 idna                           3.7
 imagecodecs                    2024.1.1
@@ -341,7 +341,7 @@ tzlocal                        5.2
 umap-learn                     0.5.12
 uri-template                   1.3.0
 urllib3                        2.2.1
-uv                             0.11.16
+uv                             0.11.17
 wcwidth                        0.2.13
 webcolors                      1.13
 webencodings                   0.5.1
@@ -573,7 +573,7 @@ hf-xet                    1.5.0                    pypi_0    pypi
 hpack                     4.0.0              pyh9f0ad1d_0    conda-forge
 httpcore                  1.0.5              pyhd8ed1ab_0    conda-forge
 httpx                     0.27.0             pyhd8ed1ab_0    conda-forge
-huggingface-hub           1.16.4                   pypi_0    pypi
+huggingface-hub           1.17.0                   pypi_0    pypi
 hyperframe                6.0.1              pyhd8ed1ab_0    conda-forge
 icu                       73.2                 h59595ed_0    conda-forge
 idna                      3.7                pyhd8ed1ab_0    conda-forge
@@ -1149,7 +1149,7 @@ umap-learn                0.5.12                   pypi_0    pypi
 unixodbc                  2.3.12               h661eb56_0    conda-forge
 uri-template              1.3.0              pyhd8ed1ab_0    conda-forge
 urllib3                   2.2.1              pyhd8ed1ab_0    conda-forge
-uv                        0.11.16                  pypi_0    pypi
+uv                        0.11.17                  pypi_0    pypi
 wcwidth                   0.2.13             pyhd8ed1ab_0    conda-forge
 webcolors                 1.13               pyhd8ed1ab_0    conda-forge
 webencodings              0.5.1              pyhd8ed1ab_2    conda-forge
@@ -1353,8 +1353,8 @@ libcrypt1/now 1:4.4.27-1 amd64 [installed,local]
 libctf-nobfd0/now 2.38-4ubuntu2.6 amd64 [installed,local]
 libctf0/now 2.38-4ubuntu2.6 amd64 [installed,local]
 libcups2/now 2.4.1op1-1ubuntu4.8 amd64 [installed,local]
-libcurl3-gnutls/now 7.81.0-1ubuntu1.16 amd64 [installed,local]
-libcurl4-openssl-dev/now 7.81.0-1ubuntu1.24 amd64 [installed,local]
+libcurl3-gnutls/now 7.81.0-1ubuntu1.24 amd64 [installed,local]
+libcurl4-gnutls-dev/now 7.81.0-1ubuntu1.24 amd64 [installed,local]
 libcurl4/now 7.81.0-1ubuntu1.24 amd64 [installed,local]
 libdatrie1/now 0.2.13-2 amd64 [installed,local]
 libdav1d-dev/now 0.9.2-1 amd64 [installed,local]

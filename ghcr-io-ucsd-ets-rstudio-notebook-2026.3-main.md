@@ -1,8 +1,8 @@
 |    | createdAt           | CMD                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       | hSize    | hcumSize   | elapsed   | Tags                                                   |
 |---:|:--------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:---------|:-----------|:----------|:-------------------------------------------------------|
 |  0 | 2024-04-19 10:33:37 | `RUN  mamba install --yes     'r-base'     'r-caret'     'r-crayon'     'r-devtools'     'r-e1071'     'r-forecast'     'r-hexbin'     'r-htmltools'     'r-htmlwidgets'     'r-irkernel'     'r-nycflights13'     'r-randomforest'     'r-rcurl'     'r-rmarkdown'     'r-rodbc'     'r-rsqlite'     'r-shiny'     'r-tidymodels'     'r-tidyverse'     'rpy2'     'unixodbc' &&     mamba clean --all -f -y &&     fix-permissions "${CONDA_DIR}" &&     fix-permissions "/home/${NB_USER}" # buildkit` | 932.6 MB | 5.8 GB     |           | ['quay.io/jupyter/datascience-notebook:python-3.11.8'] |
-| 26 | 2026-05-27 19:16:15 | `WORKDIR /home/jovyan`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    | 0 B      | 7.1 GB     | 0s        | ['ghcr.io/ucsd-ets/datascience-notebook:2026.3-main']  |
-| 41 | 2026-05-27 19:22:20 | `conda init bash`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         | 81.8 kB  | 8.6 GB     | 2s        | ['ghcr.io/ucsd-ets/rstudio-notebook:2026.3-main']      |
+| 26 | 2026-05-29 17:25:20 | `WORKDIR /home/jovyan`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    | 0 B      | 7.1 GB     | 0s        | ['ghcr.io/ucsd-ets/datascience-notebook:2026.3-main']  |
+| 41 | 2026-05-29 17:30:56 | `conda init bash`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         | 81.8 kB  | 8.6 GB     | 2s        | ['ghcr.io/ucsd-ets/rstudio-notebook:2026.3-main']      |
 
 ## Python Version
 
@@ -263,7 +263,7 @@ tzlocal                   5.2
 umap-learn                0.5.12
 uri-template              1.3.0
 urllib3                   2.2.1
-uv                        0.11.16
+uv                        0.11.17
 wcwidth                   0.2.13
 webcolors                 1.13
 webencodings              0.5.1
@@ -975,7 +975,7 @@ umap-learn                0.5.12                   pypi_0    pypi
 unixodbc                  2.3.12               h661eb56_0    conda-forge
 uri-template              1.3.0              pyhd8ed1ab_0    conda-forge
 urllib3                   2.2.1              pyhd8ed1ab_0    conda-forge
-uv                        0.11.16                  pypi_0    pypi
+uv                        0.11.17                  pypi_0    pypi
 wcwidth                   0.2.13             pyhd8ed1ab_0    conda-forge
 webcolors                 1.13               pyhd8ed1ab_0    conda-forge
 webencodings              0.5.1              pyhd8ed1ab_2    conda-forge
@@ -1189,8 +1189,8 @@ libcrypt1/now 1:4.4.27-1 amd64 [installed,local]
 libctf-nobfd0/now 2.38-4ubuntu2.6 amd64 [installed,local]
 libctf0/now 2.38-4ubuntu2.6 amd64 [installed,local]
 libcups2/now 2.4.1op1-1ubuntu4.8 amd64 [installed,local]
-libcurl3-gnutls/now 7.81.0-1ubuntu1.16 amd64 [installed,local]
-libcurl4-openssl-dev/now 7.81.0-1ubuntu1.24 amd64 [installed,local]
+libcurl3-gnutls/now 7.81.0-1ubuntu1.24 amd64 [installed,local]
+libcurl4-gnutls-dev/now 7.81.0-1ubuntu1.24 amd64 [installed,local]
 libcurl4/now 7.81.0-1ubuntu1.24 amd64 [installed,local]
 libdatrie1/now 0.2.13-2 amd64 [installed,local]
 libdav1d-dev/now 0.9.2-1 amd64 [installed,local]
